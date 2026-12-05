@@ -1,0 +1,801 @@
+Patient ID,Age,Gender,Medical Condition,Admission Date,Discharge Date,Length of Stay,Hospital,Department,Doctor Name,Admission Type,Insurance Provider,Billing Amount
+P0001,29,Female,Diabetes,2025-10-16,2025-10-31,15,City Hospital,Endocrinology,Dr. Joshi,Emergency,HDFC ERGO,21141.57
+P0002,55,Female,Arthritis,2025-11-23,2025-11-25,2,City Hospital,Rheumatology,Dr. Patel,Elective,Care Health,14391.02
+P0003,72,Female,Hypertension,2024-04-05,2024-04-21,16,Hope Hospital,Cardiology,Dr. Deshmukh,Emergency,Niva Bupa,22915.2
+P0004,1,Female,Hypertension,2025-03-05,2025-03-12,7,Central Care Hospital,Cardiology,Dr. Kulkarni,Urgent,Care Health,15051.53
+P0005,44,Female,Asthma,2024-12-14,2024-12-15,1,City Hospital,General Medicine,Dr. Shah,Emergency,Care Health,42048.38
+P0006,34,Female,Diabetes,2025-01-24,2025-02-10,17,Central Care Hospital,General Medicine,Dr. Deshmukh,Urgent,Care Health,19150.91
+P0007,71,Male,Diabetes,2025-07-03,2025-07-04,1,Hope Hospital,General Medicine,Dr. Joshi,Elective,Star Health,17150.9
+P0008,85,Female,Flu,2025-01-05,2025-01-24,19,Sunrise Medical Center,General Medicine,Dr. Deshmukh,Emergency,ICICI Lombard,7620.96
+P0009,59,Male,Hypertension,2024-03-22,2024-03-24,2,Green Valley Hospital,Cardiology,Dr. Shah,Elective,Star Health,14311.51
+P0010,88,Female,Asthma,2025-01-14,2025-02-01,18,Hope Hospital,Pulmonology,Dr. Patel,Emergency,ICICI Lombard,25648.39
+P0011,60,Male,Hypertension,2025-10-12,2025-10-25,13,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Urgent,ICICI Lombard,14590.89
+P0012,8,Female,Arthritis,2025-10-17,2025-10-23,6,City Hospital,Rheumatology,Dr. Sharma,Urgent,HDFC ERGO,27546.9
+P0013,73,Male,Heart Disease,2024-11-19,2024-12-04,15,Green Valley Hospital,Cardiology,Dr. Rao,Emergency,ICICI Lombard,60794.88
+P0014,59,Female,Heart Disease,2025-11-02,2025-11-17,15,Sunrise Medical Center,Cardiothoracic,Dr. Patel,Urgent,Care Health,87388.61
+P0015,75,Male,Hypertension,2024-05-22,2024-05-30,8,Hope Hospital,Cardiology,Dr. Shah,Elective,Niva Bupa,16217.73
+P0016,66,Male,Asthma,2025-02-12,2025-02-17,5,City Hospital,General Medicine,Dr. Rao,Emergency,ICICI Lombard,43006.49
+P0017,88,Male,Diabetes,2024-02-18,2024-03-03,14,Hope Hospital,General Medicine,Dr. Joshi,Emergency,ICICI Lombard,18905.05
+P0018,68,Male,Heart Disease,2024-03-06,2024-03-15,9,Hope Hospital,Cardiology,Dr. Joshi,Urgent,HDFC ERGO,91516.24
+P0019,69,Male,Arthritis,2024-01-12,2024-01-21,9,Sunrise Medical Center,Rheumatology,Dr. Patel,Elective,ICICI Lombard,23907.37
+P0020,34,Female,Asthma,2024-04-24,2024-05-05,11,Hope Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,25628.37
+P0021,78,Female,Arthritis,2024-04-18,2024-04-24,6,Green Valley Hospital,Rheumatology,Dr. Mehta,Emergency,Care Health,31351.31
+P0022,68,Female,Hypertension,2025-01-17,2025-02-02,16,Hope Hospital,General Medicine,Dr. Kulkarni,Urgent,Care Health,21957.55
+P0023,40,Female,Heart Disease,2024-11-27,2024-12-07,10,City Hospital,Cardiothoracic,Dr. Patel,Emergency,ICICI Lombard,103450.96
+P0024,63,Female,Flu,2024-09-03,2024-09-11,8,Hope Hospital,General Medicine,Dr. Rao,Elective,Star Health,5748.18
+P0025,22,Male,Hypertension,2024-05-08,2024-05-22,14,Hope Hospital,General Medicine,Dr. Kulkarni,Elective,HDFC ERGO,21112.18
+P0026,89,Female,Heart Disease,2025-09-13,2025-10-01,18,Sunrise Medical Center,Cardiology,Dr. Mehta,Elective,Niva Bupa,76622.19
+P0027,67,Male,Arthritis,2025-02-12,2025-02-13,1,City Hospital,Rheumatology,Dr. Deshmukh,Urgent,Care Health,23011.04
+P0028,71,Female,Hypertension,2024-09-10,2024-09-19,9,Hope Hospital,General Medicine,Dr. Mehta,Emergency,ICICI Lombard,13503.26
+P0029,30,Female,Diabetes,2024-08-13,2024-08-20,7,City Hospital,General Medicine,Dr. Sharma,Emergency,ICICI Lombard,28063.64
+P0030,63,Female,Diabetes,2024-12-04,2024-12-08,4,Hope Hospital,Endocrinology,Dr. Sharma,Urgent,Care Health,18066.58
+P0031,61,Female,Arthritis,2024-05-15,2024-05-17,2,Central Care Hospital,Rheumatology,Dr. Joshi,Elective,Care Health,22136.69
+P0032,46,Male,Hypertension,2025-02-20,2025-03-02,10,Central Care Hospital,Cardiology,Dr. Deshmukh,Emergency,Care Health,23838.02
+P0033,83,Female,Arthritis,2025-04-23,2025-04-27,4,City Hospital,Rheumatology,Dr. Shah,Emergency,Star Health,31664.64
+P0034,32,Female,Arthritis,2025-02-16,2025-03-04,16,Green Valley Hospital,Rheumatology,Dr. Patel,Emergency,ICICI Lombard,36162.13
+P0035,60,Female,Heart Disease,2025-07-03,2025-07-09,6,City Hospital,Cardiothoracic,Dr. Kulkarni,Emergency,Care Health,59161.69
+P0036,70,Female,Flu,2025-03-29,2025-04-11,13,City Hospital,Pulmonology,Dr. Shah,Emergency,Star Health,12654.53
+P0037,52,Female,Hypertension,2024-08-30,2024-09-02,3,Green Valley Hospital,Cardiology,Dr. Deshmukh,Urgent,HDFC ERGO,17855.25
+P0038,59,Male,Diabetes,2025-01-23,2025-02-01,9,Central Care Hospital,General Medicine,Dr. Shah,Elective,Niva Bupa,15518.92
+P0039,63,Female,Arthritis,2025-12-14,2025-12-19,5,Green Valley Hospital,Rheumatology,Dr. Patel,Elective,HDFC ERGO,21892.29
+P0040,70,Female,Hypertension,2024-10-30,2024-11-05,6,Sunrise Medical Center,Cardiology,Dr. Patel,Elective,Care Health,16700.16
+P0041,68,Female,Diabetes,2024-02-28,2024-03-10,11,City Hospital,General Medicine,Dr. Deshmukh,Urgent,Star Health,21782.2
+P0042,9,Female,Diabetes,2025-06-04,2025-06-08,4,Central Care Hospital,General Medicine,Dr. Sharma,Elective,ICICI Lombard,12686.71
+P0043,80,Female,Flu,2024-05-02,2024-05-13,11,Central Care Hospital,Pulmonology,Dr. Mehta,Emergency,ICICI Lombard,12156.65
+P0044,34,Female,Flu,2025-11-04,2025-11-09,5,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Urgent,Star Health,8308.48
+P0045,39,Male,Asthma,2024-09-01,2024-09-04,3,Sunrise Medical Center,General Medicine,Dr. Rao,Urgent,ICICI Lombard,30040.01
+P0046,13,Female,Diabetes,2024-03-15,2024-03-28,13,Hope Hospital,General Medicine,Dr. Mehta,Urgent,Niva Bupa,29989.41
+P0047,9,Female,Flu,2024-08-06,2024-08-17,11,Sunrise Medical Center,General Medicine,Dr. Sharma,Emergency,Care Health,15083.36
+P0048,39,Female,Hypertension,2024-10-18,2024-11-03,16,Hope Hospital,Cardiology,Dr. Shah,Urgent,ICICI Lombard,18708.91
+P0049,34,Female,Arthritis,2024-11-02,2024-11-15,13,City Hospital,Orthopedics,Dr. Mehta,Emergency,Care Health,36517.54
+P0050,44,Female,Hypertension,2025-07-20,2025-08-04,15,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Emergency,Star Health,22960.74
+P0051,7,Female,Heart Disease,2025-06-01,2025-06-13,12,Central Care Hospital,Cardiology,Dr. Rao,Emergency,Niva Bupa,102207.15
+P0052,82,Male,Diabetes,2024-10-10,2024-10-15,5,Green Valley Hospital,General Medicine,Dr. Sharma,Emergency,Care Health,30785.56
+P0053,15,Female,Flu,2025-03-28,2025-04-11,14,Green Valley Hospital,Pulmonology,Dr. Shah,Elective,Star Health,8789.8
+P0054,19,Male,Diabetes,2025-07-12,2025-07-13,1,Green Valley Hospital,Endocrinology,Dr. Patel,Elective,ICICI Lombard,20088.14
+P0055,6,Male,Asthma,2024-02-12,2024-02-24,12,Green Valley Hospital,General Medicine,Dr. Patel,Urgent,Care Health,35330.7
+P0056,72,Male,Hypertension,2025-11-29,2025-12-17,18,Hope Hospital,Cardiology,Dr. Kulkarni,Elective,ICICI Lombard,13994.14
+P0057,23,Male,Hypertension,2024-06-07,2024-06-10,3,City Hospital,Cardiology,Dr. Joshi,Elective,HDFC ERGO,21464.47
+P0058,53,Female,Arthritis,2024-07-02,2024-07-19,17,Sunrise Medical Center,Rheumatology,Dr. Shah,Elective,HDFC ERGO,25518.18
+P0059,61,Female,Arthritis,2024-06-12,2024-06-29,17,Green Valley Hospital,Rheumatology,Dr. Patel,Emergency,HDFC ERGO,36388.8
+P0060,30,Female,Asthma,2025-04-16,2025-04-28,12,City Hospital,General Medicine,Dr. Rao,Emergency,Niva Bupa,38202.41
+P0061,9,Male,Hypertension,2025-11-06,2025-11-24,18,Sunrise Medical Center,General Medicine,Dr. Mehta,Urgent,Care Health,15057.22
+P0062,69,Male,Flu,2025-10-18,2025-11-06,19,City Hospital,Pulmonology,Dr. Shah,Urgent,Niva Bupa,13201.26
+P0063,34,Female,Asthma,2024-04-28,2024-05-05,7,City Hospital,General Medicine,Dr. Shah,Emergency,HDFC ERGO,42174.82
+P0064,56,Female,Heart Disease,2025-09-02,2025-09-19,17,Central Care Hospital,Cardiothoracic,Dr. Mehta,Emergency,Care Health,94976.33
+P0065,1,Female,Hypertension,2025-08-13,2025-08-21,8,Sunrise Medical Center,General Medicine,Dr. Mehta,Emergency,Niva Bupa,24644.82
+P0066,80,Male,Diabetes,2025-03-17,2025-03-23,6,City Hospital,Endocrinology,Dr. Shah,Elective,Care Health,24959.1
+P0067,52,Male,Flu,2024-11-03,2024-11-22,19,Hope Hospital,Pulmonology,Dr. Rao,Emergency,Care Health,10548.51
+P0068,87,Female,Hypertension,2024-05-10,2024-05-30,20,Hope Hospital,General Medicine,Dr. Shah,Urgent,Star Health,24189.52
+P0069,39,Male,Asthma,2025-08-05,2025-08-06,1,Green Valley Hospital,Pulmonology,Dr. Mehta,Urgent,Star Health,33319.6
+P0070,57,Male,Flu,2025-03-16,2025-03-31,15,Green Valley Hospital,General Medicine,Dr. Joshi,Urgent,Niva Bupa,8351.75
+P0071,22,Female,Heart Disease,2025-06-07,2025-06-23,16,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Elective,Niva Bupa,77982.61
+P0072,31,Male,Arthritis,2025-06-11,2025-06-13,2,Green Valley Hospital,Rheumatology,Dr. Patel,Urgent,Care Health,21117.46
+P0073,61,Female,Hypertension,2024-07-22,2024-08-11,20,Central Care Hospital,General Medicine,Dr. Sharma,Emergency,ICICI Lombard,17128.95
+P0074,50,Male,Arthritis,2025-02-28,2025-03-04,4,Central Care Hospital,Rheumatology,Dr. Kulkarni,Urgent,ICICI Lombard,28167.56
+P0075,14,Male,Hypertension,2024-09-06,2024-09-14,8,Green Valley Hospital,Cardiology,Dr. Kulkarni,Elective,ICICI Lombard,9816.54
+P0076,32,Female,Arthritis,2024-06-29,2024-07-02,3,Central Care Hospital,Rheumatology,Dr. Mehta,Urgent,Care Health,15874.02
+P0077,77,Male,Heart Disease,2024-05-16,2024-05-31,15,Central Care Hospital,Cardiothoracic,Dr. Rao,Elective,Niva Bupa,79217.27
+P0078,71,Male,Arthritis,2025-09-19,2025-09-30,11,Green Valley Hospital,Rheumatology,Dr. Kulkarni,Elective,ICICI Lombard,19827.85
+P0079,82,Male,Heart Disease,2025-05-01,2025-05-17,16,Hope Hospital,Cardiothoracic,Dr. Joshi,Emergency,Star Health,62948.54
+P0080,37,Female,Arthritis,2025-05-11,2025-05-12,1,Sunrise Medical Center,Rheumatology,Dr. Deshmukh,Emergency,HDFC ERGO,27051.25
+P0081,20,Female,Asthma,2024-12-09,2024-12-22,13,Central Care Hospital,Pulmonology,Dr. Patel,Elective,Care Health,15718.17
+P0082,53,Male,Hypertension,2025-12-11,2025-12-13,2,Hope Hospital,General Medicine,Dr. Kulkarni,Elective,HDFC ERGO,10520.75
+P0083,50,Female,Heart Disease,2025-04-22,2025-04-26,4,Hope Hospital,Cardiothoracic,Dr. Rao,Emergency,Star Health,97736.24
+P0084,50,Male,Heart Disease,2025-01-24,2025-02-06,13,Hope Hospital,Cardiothoracic,Dr. Deshmukh,Emergency,ICICI Lombard,69156.97
+P0085,35,Male,Flu,2025-07-13,2025-08-02,20,Central Care Hospital,General Medicine,Dr. Joshi,Elective,Care Health,8324.67
+P0086,52,Female,Heart Disease,2024-01-30,2024-02-12,13,Central Care Hospital,Cardiothoracic,Dr. Rao,Emergency,Niva Bupa,88603.53
+P0087,76,Female,Flu,2024-05-10,2024-05-26,16,City Hospital,Pulmonology,Dr. Kulkarni,Urgent,HDFC ERGO,12655.0
+P0088,7,Male,Heart Disease,2025-10-20,2025-11-02,13,Central Care Hospital,Cardiothoracic,Dr. Mehta,Emergency,HDFC ERGO,75687.39
+P0089,49,Male,Hypertension,2024-12-01,2024-12-11,10,Central Care Hospital,Cardiology,Dr. Rao,Urgent,Care Health,15870.01
+P0090,7,Male,Diabetes,2024-09-15,2024-09-24,9,Green Valley Hospital,General Medicine,Dr. Mehta,Urgent,Care Health,25858.84
+P0091,4,Female,Diabetes,2025-10-27,2025-11-11,15,Green Valley Hospital,General Medicine,Dr. Joshi,Elective,Star Health,21085.27
+P0092,86,Female,Flu,2024-01-21,2024-02-10,20,Hope Hospital,General Medicine,Dr. Shah,Emergency,Care Health,8110.55
+P0093,22,Female,Heart Disease,2024-08-11,2024-08-26,15,Green Valley Hospital,Cardiothoracic,Dr. Kulkarni,Elective,ICICI Lombard,69493.52
+P0094,74,Male,Diabetes,2024-11-14,2024-12-01,17,Central Care Hospital,General Medicine,Dr. Deshmukh,Urgent,Care Health,28837.37
+P0095,32,Female,Diabetes,2024-07-22,2024-07-30,8,Sunrise Medical Center,General Medicine,Dr. Mehta,Urgent,Niva Bupa,27209.27
+P0096,73,Female,Flu,2025-12-01,2025-12-17,16,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,Niva Bupa,10295.85
+P0097,83,Male,Heart Disease,2025-06-29,2025-07-13,14,City Hospital,Cardiology,Dr. Kulkarni,Elective,Care Health,38784.1
+P0098,82,Male,Heart Disease,2025-03-06,2025-03-23,17,Green Valley Hospital,Cardiothoracic,Dr. Mehta,Emergency,ICICI Lombard,105333.28
+P0099,35,Male,Hypertension,2025-03-21,2025-04-09,19,Central Care Hospital,Cardiology,Dr. Deshmukh,Elective,Star Health,21335.68
+P0100,32,Female,Arthritis,2025-03-22,2025-03-26,4,Sunrise Medical Center,Rheumatology,Dr. Rao,Urgent,Care Health,20880.4
+P0101,86,Male,Hypertension,2025-04-06,2025-04-21,15,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Elective,ICICI Lombard,16588.2
+P0102,28,Male,Heart Disease,2024-01-30,2024-02-14,15,Sunrise Medical Center,Cardiology,Dr. Shah,Elective,Niva Bupa,43750.95
+P0103,36,Female,Asthma,2024-12-14,2024-12-28,14,Hope Hospital,Pulmonology,Dr. Rao,Elective,Star Health,26640.83
+P0104,72,Female,Diabetes,2024-07-14,2024-07-16,2,Central Care Hospital,General Medicine,Dr. Shah,Emergency,Care Health,23695.96
+P0105,12,Male,Arthritis,2025-10-23,2025-10-30,7,Green Valley Hospital,Orthopedics,Dr. Sharma,Urgent,Niva Bupa,29539.96
+P0106,48,Male,Arthritis,2025-02-18,2025-02-28,10,Hope Hospital,Orthopedics,Dr. Mehta,Emergency,Niva Bupa,31891.54
+P0107,43,Male,Asthma,2025-06-27,2025-07-02,5,Central Care Hospital,Pulmonology,Dr. Sharma,Urgent,HDFC ERGO,31542.73
+P0108,25,Male,Asthma,2024-10-04,2024-10-11,7,City Hospital,Pulmonology,Dr. Joshi,Emergency,Star Health,22171.78
+P0109,62,Male,Arthritis,2025-07-02,2025-07-15,13,Hope Hospital,Orthopedics,Dr. Mehta,Emergency,HDFC ERGO,22223.91
+P0110,25,Male,Flu,2025-06-21,2025-07-02,11,Green Valley Hospital,Pulmonology,Dr. Rao,Emergency,Niva Bupa,7888.55
+P0111,17,Male,Hypertension,2025-01-04,2025-01-23,19,City Hospital,General Medicine,Dr. Kulkarni,Emergency,Care Health,24632.4
+P0112,82,Male,Flu,2024-02-25,2024-03-10,14,City Hospital,General Medicine,Dr. Mehta,Emergency,HDFC ERGO,15176.93
+P0113,44,Female,Flu,2024-01-13,2024-01-26,13,City Hospital,General Medicine,Dr. Joshi,Emergency,HDFC ERGO,11156.09
+P0114,63,Female,Heart Disease,2024-09-15,2024-09-17,2,Hope Hospital,Cardiothoracic,Dr. Joshi,Emergency,Star Health,52143.9
+P0115,73,Male,Arthritis,2025-10-06,2025-10-12,6,City Hospital,Rheumatology,Dr. Rao,Emergency,Niva Bupa,20772.67
+P0116,77,Female,Diabetes,2024-09-11,2024-09-25,14,Hope Hospital,Endocrinology,Dr. Kulkarni,Urgent,Niva Bupa,20346.84
+P0117,76,Male,Heart Disease,2025-01-24,2025-02-11,18,Sunrise Medical Center,Cardiology,Dr. Sharma,Elective,Care Health,48833.54
+P0118,13,Female,Flu,2025-08-05,2025-08-13,8,Green Valley Hospital,Pulmonology,Dr. Rao,Emergency,Care Health,15315.34
+P0119,71,Female,Arthritis,2024-09-27,2024-10-12,15,Green Valley Hospital,Orthopedics,Dr. Rao,Emergency,Niva Bupa,22731.09
+P0120,38,Female,Heart Disease,2024-01-03,2024-01-14,11,Green Valley Hospital,Cardiothoracic,Dr. Rao,Urgent,ICICI Lombard,71159.35
+P0121,10,Female,Arthritis,2024-10-22,2024-10-31,9,Sunrise Medical Center,Orthopedics,Dr. Joshi,Emergency,HDFC ERGO,36117.51
+P0122,55,Female,Flu,2025-10-02,2025-10-17,15,Hope Hospital,Pulmonology,Dr. Kulkarni,Elective,Niva Bupa,11175.48
+P0123,19,Female,Arthritis,2024-08-18,2024-08-27,9,City Hospital,Orthopedics,Dr. Rao,Emergency,Care Health,23287.66
+P0124,37,Male,Asthma,2024-06-18,2024-06-22,4,City Hospital,Pulmonology,Dr. Joshi,Urgent,Star Health,33127.62
+P0125,35,Male,Arthritis,2025-04-24,2025-05-05,11,Central Care Hospital,Rheumatology,Dr. Sharma,Emergency,Star Health,26244.18
+P0126,42,Male,Flu,2024-03-23,2024-04-02,10,City Hospital,Pulmonology,Dr. Patel,Emergency,Star Health,10752.73
+P0127,74,Female,Hypertension,2024-04-03,2024-04-19,16,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Elective,Star Health,19781.5
+P0128,67,Male,Diabetes,2025-08-13,2025-08-29,16,Sunrise Medical Center,Endocrinology,Dr. Kulkarni,Elective,Niva Bupa,14222.75
+P0129,12,Male,Flu,2024-07-04,2024-07-11,7,Sunrise Medical Center,General Medicine,Dr. Deshmukh,Urgent,Niva Bupa,11972.84
+P0130,21,Male,Asthma,2025-02-22,2025-03-01,7,Central Care Hospital,General Medicine,Dr. Shah,Emergency,Niva Bupa,21790.29
+P0131,71,Female,Heart Disease,2025-12-11,2025-12-18,7,Central Care Hospital,Cardiology,Dr. Rao,Emergency,Care Health,104407.0
+P0132,52,Female,Asthma,2024-03-31,2024-04-15,15,Hope Hospital,Pulmonology,Dr. Shah,Emergency,Care Health,22059.3
+P0133,80,Male,Heart Disease,2025-04-18,2025-04-28,10,Central Care Hospital,Cardiothoracic,Dr. Deshmukh,Emergency,Star Health,79057.8
+P0134,37,Male,Hypertension,2024-02-22,2024-03-01,8,Central Care Hospital,Cardiology,Dr. Rao,Emergency,Star Health,15284.91
+P0135,31,Female,Diabetes,2024-05-04,2024-05-18,14,Sunrise Medical Center,Endocrinology,Dr. Kulkarni,Elective,HDFC ERGO,20467.75
+P0136,15,Male,Diabetes,2025-07-18,2025-07-31,13,City Hospital,General Medicine,Dr. Joshi,Urgent,Niva Bupa,14998.54
+P0137,66,Male,Hypertension,2025-10-25,2025-11-01,7,Central Care Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,21101.63
+P0138,50,Female,Heart Disease,2025-05-09,2025-05-10,1,Hope Hospital,Cardiology,Dr. Patel,Emergency,HDFC ERGO,81007.65
+P0139,36,Male,Arthritis,2025-06-04,2025-06-14,10,Sunrise Medical Center,Orthopedics,Dr. Patel,Elective,Star Health,26824.43
+P0140,39,Male,Asthma,2025-06-03,2025-06-12,9,Green Valley Hospital,General Medicine,Dr. Patel,Elective,Care Health,19277.97
+P0141,70,Male,Flu,2025-04-02,2025-04-15,13,Central Care Hospital,Pulmonology,Dr. Kulkarni,Urgent,Star Health,8426.76
+P0142,50,Female,Hypertension,2024-11-25,2024-11-29,4,Central Care Hospital,General Medicine,Dr. Rao,Elective,Star Health,12615.67
+P0143,49,Male,Asthma,2024-02-14,2024-03-03,18,Green Valley Hospital,General Medicine,Dr. Patel,Elective,Care Health,26712.01
+P0144,43,Female,Diabetes,2025-05-22,2025-05-25,3,Central Care Hospital,General Medicine,Dr. Shah,Emergency,Niva Bupa,34561.47
+P0145,19,Male,Flu,2024-04-12,2024-04-16,4,Green Valley Hospital,General Medicine,Dr. Joshi,Elective,HDFC ERGO,5298.22
+P0146,80,Male,Heart Disease,2024-03-17,2024-04-03,17,City Hospital,Cardiothoracic,Dr. Patel,Elective,Niva Bupa,47411.0
+P0147,41,Male,Arthritis,2024-12-02,2024-12-10,8,Hope Hospital,Rheumatology,Dr. Rao,Elective,Niva Bupa,19080.15
+P0148,37,Female,Flu,2024-02-06,2024-02-13,7,City Hospital,General Medicine,Dr. Kulkarni,Emergency,ICICI Lombard,12473.23
+P0149,13,Male,Diabetes,2025-03-20,2025-03-24,4,Green Valley Hospital,Endocrinology,Dr. Joshi,Elective,ICICI Lombard,21836.03
+P0150,8,Male,Asthma,2025-12-11,2025-12-27,16,Sunrise Medical Center,Pulmonology,Dr. Mehta,Elective,HDFC ERGO,15109.44
+P0151,73,Female,Heart Disease,2025-01-18,2025-02-05,18,Green Valley Hospital,Cardiothoracic,Dr. Sharma,Emergency,Care Health,79813.78
+P0152,88,Female,Diabetes,2024-06-28,2024-07-04,6,Central Care Hospital,General Medicine,Dr. Patel,Urgent,Niva Bupa,19789.93
+P0153,59,Male,Hypertension,2025-08-20,2025-08-22,2,City Hospital,General Medicine,Dr. Patel,Emergency,HDFC ERGO,23496.56
+P0154,57,Male,Asthma,2025-04-21,2025-05-02,11,Hope Hospital,Pulmonology,Dr. Joshi,Elective,Star Health,17080.37
+P0155,59,Male,Arthritis,2024-11-02,2024-11-12,10,Green Valley Hospital,Orthopedics,Dr. Deshmukh,Elective,Care Health,24045.02
+P0156,46,Male,Heart Disease,2025-01-28,2025-01-29,1,Sunrise Medical Center,Cardiothoracic,Dr. Shah,Emergency,HDFC ERGO,70915.54
+P0157,88,Female,Arthritis,2024-01-23,2024-02-02,10,Hope Hospital,Orthopedics,Dr. Rao,Urgent,ICICI Lombard,15099.0
+P0158,46,Female,Asthma,2025-05-23,2025-06-11,19,Green Valley Hospital,Pulmonology,Dr. Patel,Elective,ICICI Lombard,18350.08
+P0159,85,Female,Asthma,2025-09-27,2025-10-01,4,City Hospital,Pulmonology,Dr. Patel,Elective,HDFC ERGO,26988.34
+P0160,5,Male,Arthritis,2025-10-04,2025-10-16,12,Green Valley Hospital,Orthopedics,Dr. Kulkarni,Emergency,Star Health,34583.99
+P0161,26,Female,Asthma,2024-04-02,2024-04-09,7,Hope Hospital,Pulmonology,Dr. Shah,Emergency,Care Health,29177.35
+P0162,22,Male,Flu,2025-01-09,2025-01-15,6,Central Care Hospital,Pulmonology,Dr. Joshi,Urgent,Care Health,7985.8
+P0163,60,Female,Arthritis,2024-10-29,2024-11-02,4,Green Valley Hospital,Orthopedics,Dr. Deshmukh,Elective,ICICI Lombard,25867.72
+P0164,72,Male,Arthritis,2024-08-19,2024-09-02,14,City Hospital,Rheumatology,Dr. Patel,Elective,Care Health,28679.08
+P0165,48,Male,Diabetes,2025-02-08,2025-02-25,17,Hope Hospital,Endocrinology,Dr. Patel,Emergency,Care Health,18197.57
+P0166,30,Male,Arthritis,2025-01-25,2025-02-10,16,City Hospital,Orthopedics,Dr. Joshi,Elective,ICICI Lombard,14733.54
+P0167,83,Female,Flu,2025-09-26,2025-09-27,1,Central Care Hospital,General Medicine,Dr. Kulkarni,Emergency,HDFC ERGO,12291.11
+P0168,6,Female,Asthma,2025-12-18,2026-01-02,15,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Urgent,HDFC ERGO,18806.52
+P0169,18,Male,Diabetes,2025-05-19,2025-06-05,17,Central Care Hospital,Endocrinology,Dr. Shah,Emergency,HDFC ERGO,33043.32
+P0170,70,Male,Arthritis,2025-01-14,2025-01-24,10,Hope Hospital,Orthopedics,Dr. Shah,Elective,Star Health,24143.74
+P0171,79,Male,Heart Disease,2024-06-07,2024-06-16,9,Sunrise Medical Center,Cardiothoracic,Dr. Patel,Elective,Care Health,72432.5
+P0172,31,Male,Arthritis,2024-02-03,2024-02-10,7,City Hospital,Rheumatology,Dr. Rao,Urgent,Care Health,23108.25
+P0173,46,Female,Asthma,2025-12-03,2025-12-06,3,Central Care Hospital,General Medicine,Dr. Deshmukh,Urgent,Care Health,36236.53
+P0174,59,Female,Hypertension,2024-10-09,2024-10-24,15,Green Valley Hospital,General Medicine,Dr. Patel,Elective,Care Health,21138.13
+P0175,43,Female,Arthritis,2025-10-19,2025-10-27,8,Green Valley Hospital,Orthopedics,Dr. Sharma,Urgent,Niva Bupa,15342.98
+P0176,27,Female,Hypertension,2025-08-01,2025-08-15,14,Green Valley Hospital,General Medicine,Dr. Shah,Emergency,HDFC ERGO,25558.05
+P0177,36,Female,Hypertension,2024-12-02,2024-12-18,16,Green Valley Hospital,General Medicine,Dr. Rao,Elective,Star Health,16901.78
+P0178,4,Female,Asthma,2025-07-07,2025-07-19,12,City Hospital,Pulmonology,Dr. Patel,Elective,ICICI Lombard,16234.7
+P0179,34,Female,Hypertension,2025-01-01,2025-01-04,3,Green Valley Hospital,General Medicine,Dr. Shah,Urgent,Star Health,11430.28
+P0180,58,Male,Flu,2025-03-07,2025-03-13,6,Hope Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,7569.14
+P0181,79,Female,Diabetes,2025-08-30,2025-09-15,16,Hope Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,17123.86
+P0182,62,Male,Heart Disease,2024-11-04,2024-11-10,6,Central Care Hospital,Cardiothoracic,Dr. Shah,Urgent,ICICI Lombard,42688.72
+P0183,10,Female,Diabetes,2025-12-03,2025-12-15,12,Sunrise Medical Center,General Medicine,Dr. Shah,Urgent,ICICI Lombard,28519.65
+P0184,82,Male,Hypertension,2025-09-14,2025-09-26,12,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,Care Health,17617.76
+P0185,56,Female,Flu,2025-09-03,2025-09-14,11,City Hospital,Pulmonology,Dr. Patel,Emergency,Niva Bupa,11387.96
+P0186,28,Male,Arthritis,2025-11-01,2025-11-15,14,Central Care Hospital,Rheumatology,Dr. Sharma,Elective,Care Health,21821.36
+P0187,54,Female,Heart Disease,2024-08-21,2024-09-01,11,Sunrise Medical Center,Cardiology,Dr. Rao,Emergency,Care Health,75200.33
+P0188,20,Male,Asthma,2025-03-13,2025-03-17,4,City Hospital,General Medicine,Dr. Deshmukh,Elective,HDFC ERGO,20887.7
+P0189,48,Female,Diabetes,2024-04-03,2024-04-18,15,Hope Hospital,General Medicine,Dr. Rao,Emergency,ICICI Lombard,17672.21
+P0190,86,Female,Flu,2024-03-02,2024-03-12,10,Central Care Hospital,Pulmonology,Dr. Patel,Elective,HDFC ERGO,8794.77
+P0191,7,Male,Arthritis,2024-12-28,2025-01-13,16,Hope Hospital,Orthopedics,Dr. Mehta,Elective,Star Health,19766.99
+P0192,20,Male,Asthma,2024-11-15,2024-11-20,5,Green Valley Hospital,General Medicine,Dr. Kulkarni,Emergency,Niva Bupa,31361.12
+P0193,36,Female,Asthma,2024-04-20,2024-05-04,14,Central Care Hospital,Pulmonology,Dr. Rao,Elective,Niva Bupa,20769.07
+P0194,4,Male,Flu,2025-07-28,2025-07-30,2,City Hospital,General Medicine,Dr. Patel,Urgent,Niva Bupa,10710.27
+P0195,44,Male,Asthma,2024-07-03,2024-07-05,2,City Hospital,Pulmonology,Dr. Joshi,Elective,Star Health,19738.13
+P0196,19,Female,Hypertension,2024-07-04,2024-07-07,3,City Hospital,Cardiology,Dr. Deshmukh,Urgent,HDFC ERGO,16743.32
+P0197,21,Male,Hypertension,2025-06-27,2025-07-02,5,Sunrise Medical Center,Cardiology,Dr. Sharma,Urgent,HDFC ERGO,17472.81
+P0198,20,Female,Flu,2024-11-28,2024-11-30,2,Hope Hospital,Pulmonology,Dr. Deshmukh,Urgent,HDFC ERGO,12481.4
+P0199,55,Male,Arthritis,2024-02-20,2024-02-26,6,Hope Hospital,Rheumatology,Dr. Mehta,Emergency,Star Health,27121.24
+P0200,15,Male,Heart Disease,2025-03-28,2025-04-10,13,Central Care Hospital,Cardiothoracic,Dr. Mehta,Emergency,HDFC ERGO,93106.12
+P0201,68,Male,Asthma,2024-04-23,2024-05-06,13,City Hospital,Pulmonology,Dr. Rao,Elective,Care Health,24739.16
+P0202,27,Male,Heart Disease,2024-08-13,2024-08-19,6,Green Valley Hospital,Cardiology,Dr. Patel,Elective,Care Health,38160.41
+P0203,64,Male,Asthma,2024-05-20,2024-06-04,15,Green Valley Hospital,General Medicine,Dr. Kulkarni,Emergency,Niva Bupa,22155.83
+P0204,72,Male,Heart Disease,2024-05-12,2024-06-01,20,City Hospital,Cardiology,Dr. Joshi,Urgent,Care Health,52756.1
+P0205,10,Male,Arthritis,2025-02-10,2025-02-25,15,Hope Hospital,Rheumatology,Dr. Patel,Emergency,Niva Bupa,17954.82
+P0206,38,Female,Flu,2025-03-15,2025-03-22,7,Central Care Hospital,General Medicine,Dr. Rao,Urgent,HDFC ERGO,10691.44
+P0207,59,Male,Asthma,2024-01-22,2024-02-05,14,City Hospital,Pulmonology,Dr. Patel,Emergency,HDFC ERGO,41820.32
+P0208,68,Female,Diabetes,2025-03-23,2025-04-07,15,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,27242.66
+P0209,22,Female,Arthritis,2024-11-13,2024-11-27,14,Hope Hospital,Orthopedics,Dr. Joshi,Emergency,Star Health,24744.28
+P0210,45,Male,Diabetes,2025-10-10,2025-10-23,13,Green Valley Hospital,General Medicine,Dr. Rao,Urgent,HDFC ERGO,16666.05
+P0211,78,Female,Diabetes,2024-08-29,2024-09-12,14,City Hospital,General Medicine,Dr. Mehta,Emergency,Niva Bupa,19629.96
+P0212,75,Male,Arthritis,2024-06-30,2024-07-20,20,Hope Hospital,Orthopedics,Dr. Kulkarni,Urgent,HDFC ERGO,28831.8
+P0213,81,Male,Arthritis,2025-10-20,2025-11-05,16,Green Valley Hospital,Orthopedics,Dr. Deshmukh,Elective,Star Health,18171.33
+P0214,36,Female,Diabetes,2025-03-26,2025-03-29,3,Sunrise Medical Center,General Medicine,Dr. Rao,Urgent,HDFC ERGO,23910.74
+P0215,8,Male,Diabetes,2025-06-03,2025-06-16,13,Sunrise Medical Center,Endocrinology,Dr. Mehta,Emergency,Niva Bupa,24580.21
+P0216,79,Male,Arthritis,2024-03-19,2024-04-07,19,Central Care Hospital,Rheumatology,Dr. Sharma,Elective,ICICI Lombard,26684.69
+P0217,6,Male,Flu,2025-08-17,2025-09-02,16,Hope Hospital,General Medicine,Dr. Mehta,Elective,Care Health,9929.09
+P0218,20,Female,Hypertension,2025-10-29,2025-11-05,7,Central Care Hospital,Cardiology,Dr. Shah,Emergency,Star Health,20867.69
+P0219,83,Female,Asthma,2024-04-15,2024-04-18,3,City Hospital,Pulmonology,Dr. Mehta,Elective,ICICI Lombard,15784.19
+P0220,67,Female,Arthritis,2024-09-10,2024-09-24,14,Sunrise Medical Center,Rheumatology,Dr. Rao,Urgent,Star Health,23035.36
+P0221,87,Female,Asthma,2025-01-16,2025-01-25,9,Sunrise Medical Center,Pulmonology,Dr. Mehta,Urgent,HDFC ERGO,32120.17
+P0222,37,Male,Asthma,2024-03-08,2024-03-26,18,Hope Hospital,Pulmonology,Dr. Kulkarni,Emergency,Niva Bupa,35423.29
+P0223,45,Male,Asthma,2024-06-02,2024-06-21,19,Central Care Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,35072.42
+P0224,72,Male,Flu,2024-05-12,2024-05-16,4,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Elective,HDFC ERGO,5742.2
+P0225,88,Female,Arthritis,2024-05-10,2024-05-29,19,Central Care Hospital,Orthopedics,Dr. Joshi,Elective,Niva Bupa,28153.74
+P0226,28,Male,Asthma,2025-06-04,2025-06-21,17,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,HDFC ERGO,26643.66
+P0227,38,Female,Hypertension,2024-07-15,2024-07-24,9,Hope Hospital,General Medicine,Dr. Mehta,Elective,Star Health,11609.34
+P0228,44,Female,Arthritis,2025-07-06,2025-07-07,1,Hope Hospital,Orthopedics,Dr. Mehta,Elective,Care Health,13603.96
+P0229,80,Female,Hypertension,2025-01-20,2025-02-09,20,Central Care Hospital,General Medicine,Dr. Patel,Emergency,ICICI Lombard,26630.29
+P0230,57,Male,Heart Disease,2024-02-14,2024-03-05,20,Central Care Hospital,Cardiothoracic,Dr. Kulkarni,Urgent,HDFC ERGO,77523.54
+P0231,61,Female,Flu,2024-08-27,2024-09-03,7,Sunrise Medical Center,General Medicine,Dr. Sharma,Emergency,ICICI Lombard,15362.75
+P0232,37,Male,Flu,2025-11-25,2025-12-11,16,Hope Hospital,General Medicine,Dr. Kulkarni,Elective,Care Health,8154.75
+P0233,78,Female,Heart Disease,2025-06-24,2025-07-13,19,Sunrise Medical Center,Cardiothoracic,Dr. Joshi,Elective,ICICI Lombard,71693.21
+P0234,14,Female,Arthritis,2024-02-23,2024-03-09,15,Sunrise Medical Center,Rheumatology,Dr. Joshi,Urgent,Care Health,21780.3
+P0235,19,Male,Hypertension,2024-03-26,2024-04-05,10,City Hospital,General Medicine,Dr. Patel,Emergency,Niva Bupa,27828.46
+P0236,54,Female,Heart Disease,2024-08-15,2024-09-04,20,Central Care Hospital,Cardiology,Dr. Joshi,Elective,Niva Bupa,76690.76
+P0237,48,Female,Asthma,2025-05-29,2025-06-11,13,City Hospital,Pulmonology,Dr. Rao,Emergency,HDFC ERGO,42934.92
+P0238,19,Female,Diabetes,2024-11-22,2024-11-28,6,City Hospital,Endocrinology,Dr. Rao,Elective,Care Health,21059.43
+P0239,61,Male,Heart Disease,2024-10-20,2024-10-25,5,Hope Hospital,Cardiology,Dr. Shah,Elective,Star Health,41856.88
+P0240,20,Male,Diabetes,2024-01-06,2024-01-16,10,City Hospital,Endocrinology,Dr. Rao,Emergency,Care Health,19987.33
+P0241,54,Male,Hypertension,2024-10-22,2024-11-03,12,City Hospital,General Medicine,Dr. Patel,Emergency,Care Health,13936.04
+P0242,66,Female,Heart Disease,2024-04-23,2024-05-13,20,Green Valley Hospital,Cardiology,Dr. Joshi,Urgent,HDFC ERGO,41944.13
+P0243,74,Male,Heart Disease,2024-10-25,2024-10-26,1,Green Valley Hospital,Cardiology,Dr. Rao,Emergency,ICICI Lombard,69219.77
+P0244,9,Female,Arthritis,2025-11-11,2025-11-13,2,Central Care Hospital,Rheumatology,Dr. Shah,Emergency,ICICI Lombard,38602.54
+P0245,33,Female,Diabetes,2025-04-26,2025-05-05,9,Sunrise Medical Center,General Medicine,Dr. Joshi,Urgent,HDFC ERGO,29701.01
+P0246,14,Male,Asthma,2024-03-10,2024-03-25,15,Green Valley Hospital,General Medicine,Dr. Rao,Emergency,Care Health,34917.8
+P0247,23,Male,Asthma,2024-02-15,2024-02-19,4,Central Care Hospital,Pulmonology,Dr. Joshi,Urgent,Star Health,32910.42
+P0248,59,Female,Hypertension,2025-10-08,2025-10-26,18,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,Care Health,10507.21
+P0249,41,Male,Diabetes,2024-07-25,2024-08-04,10,Hope Hospital,General Medicine,Dr. Joshi,Elective,ICICI Lombard,24455.38
+P0250,83,Female,Flu,2025-02-11,2025-03-01,18,Sunrise Medical Center,General Medicine,Dr. Rao,Urgent,ICICI Lombard,6249.53
+P0251,16,Male,Diabetes,2024-12-31,2025-01-01,1,Central Care Hospital,General Medicine,Dr. Joshi,Elective,Star Health,16479.72
+P0252,44,Female,Arthritis,2025-02-13,2025-03-01,16,Central Care Hospital,Rheumatology,Dr. Mehta,Urgent,Star Health,32549.21
+P0253,35,Female,Heart Disease,2025-12-09,2025-12-27,18,Central Care Hospital,Cardiology,Dr. Shah,Urgent,Star Health,81455.42
+P0254,70,Male,Heart Disease,2024-03-21,2024-03-27,6,Sunrise Medical Center,Cardiothoracic,Dr. Sharma,Urgent,ICICI Lombard,82722.97
+P0255,58,Male,Diabetes,2024-04-15,2024-04-29,14,Green Valley Hospital,General Medicine,Dr. Joshi,Emergency,ICICI Lombard,21542.24
+P0256,46,Male,Heart Disease,2025-12-07,2025-12-27,20,Sunrise Medical Center,Cardiothoracic,Dr. Rao,Urgent,Niva Bupa,43255.67
+P0257,47,Female,Diabetes,2025-10-16,2025-10-28,12,City Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,28188.24
+P0258,17,Female,Flu,2024-05-26,2024-06-07,12,Green Valley Hospital,Pulmonology,Dr. Sharma,Elective,Care Health,8004.31
+P0259,5,Female,Asthma,2025-10-22,2025-10-24,2,Central Care Hospital,Pulmonology,Dr. Sharma,Urgent,Star Health,35662.21
+P0260,18,Male,Asthma,2025-01-14,2025-01-24,10,Central Care Hospital,General Medicine,Dr. Mehta,Urgent,Niva Bupa,18001.16
+P0261,4,Female,Arthritis,2024-11-17,2024-11-24,7,Central Care Hospital,Orthopedics,Dr. Sharma,Emergency,Care Health,38297.23
+P0262,34,Male,Heart Disease,2025-06-14,2025-07-04,20,Green Valley Hospital,Cardiothoracic,Dr. Patel,Elective,ICICI Lombard,40931.48
+P0263,26,Female,Asthma,2025-09-18,2025-10-04,16,Green Valley Hospital,General Medicine,Dr. Joshi,Elective,Niva Bupa,31875.87
+P0264,12,Male,Heart Disease,2024-03-16,2024-03-25,9,Sunrise Medical Center,Cardiothoracic,Dr. Rao,Emergency,ICICI Lombard,90636.67
+P0265,39,Female,Diabetes,2025-12-27,2026-01-06,10,Green Valley Hospital,Endocrinology,Dr. Mehta,Urgent,ICICI Lombard,18263.4
+P0266,18,Female,Flu,2025-01-05,2025-01-06,1,Central Care Hospital,Pulmonology,Dr. Rao,Emergency,Star Health,15531.55
+P0267,71,Female,Asthma,2024-01-27,2024-02-01,5,Hope Hospital,General Medicine,Dr. Mehta,Urgent,Star Health,23911.76
+P0268,62,Male,Diabetes,2024-03-29,2024-04-10,12,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,35227.13
+P0269,10,Male,Diabetes,2025-08-11,2025-08-17,6,Central Care Hospital,Endocrinology,Dr. Sharma,Emergency,ICICI Lombard,21958.02
+P0270,71,Female,Flu,2025-11-27,2025-12-01,4,Green Valley Hospital,Pulmonology,Dr. Kulkarni,Emergency,Niva Bupa,14605.58
+P0271,16,Female,Flu,2025-03-19,2025-04-07,19,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Elective,ICICI Lombard,5554.64
+P0272,45,Male,Hypertension,2024-06-17,2024-07-01,14,City Hospital,Cardiology,Dr. Sharma,Emergency,Star Health,24653.68
+P0273,17,Male,Hypertension,2024-09-13,2024-09-15,2,Hope Hospital,Cardiology,Dr. Patel,Urgent,ICICI Lombard,18814.11
+P0274,75,Female,Diabetes,2025-06-30,2025-07-16,16,Green Valley Hospital,Endocrinology,Dr. Kulkarni,Urgent,Niva Bupa,16247.61
+P0275,73,Female,Flu,2025-11-05,2025-11-19,14,City Hospital,General Medicine,Dr. Deshmukh,Elective,Star Health,9072.89
+P0276,34,Female,Diabetes,2024-03-24,2024-04-01,8,Hope Hospital,Endocrinology,Dr. Sharma,Elective,Star Health,22802.72
+P0277,81,Male,Flu,2025-03-02,2025-03-20,18,Sunrise Medical Center,General Medicine,Dr. Joshi,Urgent,Star Health,9645.56
+P0278,39,Male,Hypertension,2025-05-09,2025-05-23,14,City Hospital,Cardiology,Dr. Shah,Elective,HDFC ERGO,17969.89
+P0279,60,Female,Diabetes,2025-12-06,2025-12-17,11,Sunrise Medical Center,General Medicine,Dr. Patel,Emergency,HDFC ERGO,23874.69
+P0280,45,Male,Hypertension,2025-09-13,2025-09-20,7,Green Valley Hospital,General Medicine,Dr. Sharma,Emergency,Star Health,24799.98
+P0281,60,Female,Flu,2025-01-14,2025-01-26,12,Sunrise Medical Center,General Medicine,Dr. Mehta,Urgent,ICICI Lombard,8328.69
+P0282,50,Male,Hypertension,2025-04-05,2025-04-09,4,Green Valley Hospital,General Medicine,Dr. Deshmukh,Emergency,Care Health,13982.31
+P0283,25,Female,Asthma,2024-06-12,2024-07-02,20,Central Care Hospital,Pulmonology,Dr. Patel,Elective,Star Health,26991.86
+P0284,3,Female,Heart Disease,2025-06-11,2025-06-13,2,Central Care Hospital,Cardiothoracic,Dr. Rao,Urgent,ICICI Lombard,56724.65
+P0285,46,Female,Heart Disease,2025-06-01,2025-06-11,10,City Hospital,Cardiothoracic,Dr. Kulkarni,Elective,Star Health,45216.35
+P0286,87,Male,Heart Disease,2024-10-15,2024-10-31,16,Sunrise Medical Center,Cardiothoracic,Dr. Patel,Urgent,Niva Bupa,83760.69
+P0287,34,Male,Diabetes,2025-07-03,2025-07-05,2,Central Care Hospital,General Medicine,Dr. Patel,Elective,HDFC ERGO,17905.36
+P0288,25,Male,Diabetes,2025-01-09,2025-01-26,17,Hope Hospital,Endocrinology,Dr. Patel,Urgent,Care Health,22898.86
+P0289,71,Male,Diabetes,2024-10-22,2024-11-06,15,Hope Hospital,General Medicine,Dr. Patel,Urgent,Niva Bupa,20912.87
+P0290,51,Male,Flu,2025-11-27,2025-12-11,14,Sunrise Medical Center,General Medicine,Dr. Rao,Emergency,Star Health,15444.72
+P0291,66,Male,Asthma,2025-07-25,2025-07-28,3,Hope Hospital,Pulmonology,Dr. Sharma,Elective,Niva Bupa,17803.42
+P0292,61,Male,Diabetes,2024-02-11,2024-02-19,8,Green Valley Hospital,Endocrinology,Dr. Deshmukh,Emergency,ICICI Lombard,29667.23
+P0293,41,Female,Flu,2025-09-12,2025-09-28,16,Central Care Hospital,General Medicine,Dr. Shah,Emergency,Niva Bupa,15067.03
+P0294,65,Male,Arthritis,2025-09-23,2025-10-04,11,Hope Hospital,Rheumatology,Dr. Sharma,Elective,Care Health,22499.59
+P0295,87,Female,Heart Disease,2024-11-02,2024-11-04,2,Central Care Hospital,Cardiothoracic,Dr. Mehta,Elective,Star Health,51957.74
+P0296,89,Female,Asthma,2025-08-20,2025-08-29,9,Hope Hospital,Pulmonology,Dr. Rao,Elective,Star Health,27065.71
+P0297,75,Female,Asthma,2025-04-30,2025-05-20,20,City Hospital,Pulmonology,Dr. Joshi,Elective,Star Health,28079.11
+P0298,80,Male,Heart Disease,2025-08-20,2025-09-08,19,Green Valley Hospital,Cardiology,Dr. Shah,Emergency,Star Health,85626.6
+P0299,15,Female,Hypertension,2025-11-28,2025-12-14,16,City Hospital,Cardiology,Dr. Kulkarni,Emergency,Star Health,28523.42
+P0300,27,Male,Asthma,2025-03-27,2025-04-15,19,Hope Hospital,General Medicine,Dr. Sharma,Urgent,Niva Bupa,24803.31
+P0301,8,Female,Heart Disease,2025-09-18,2025-09-22,4,Hope Hospital,Cardiothoracic,Dr. Rao,Elective,ICICI Lombard,68126.84
+P0302,68,Male,Flu,2024-07-31,2024-08-13,13,Sunrise Medical Center,Pulmonology,Dr. Mehta,Emergency,ICICI Lombard,12741.64
+P0303,46,Male,Heart Disease,2024-06-26,2024-07-02,6,Hope Hospital,Cardiothoracic,Dr. Deshmukh,Elective,ICICI Lombard,50812.39
+P0304,39,Female,Hypertension,2025-05-10,2025-05-15,5,Sunrise Medical Center,General Medicine,Dr. Mehta,Elective,ICICI Lombard,13098.08
+P0305,41,Male,Arthritis,2024-10-22,2024-11-04,13,Sunrise Medical Center,Orthopedics,Dr. Deshmukh,Emergency,Care Health,32777.75
+P0306,87,Male,Arthritis,2025-07-27,2025-08-02,6,Central Care Hospital,Orthopedics,Dr. Rao,Emergency,Star Health,20182.48
+P0307,11,Male,Hypertension,2024-12-19,2024-12-29,10,Central Care Hospital,Cardiology,Dr. Sharma,Emergency,ICICI Lombard,17822.11
+P0308,69,Male,Asthma,2025-11-02,2025-11-21,19,Hope Hospital,Pulmonology,Dr. Patel,Elective,Star Health,18066.17
+P0309,76,Female,Asthma,2025-12-13,2025-12-19,6,Green Valley Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,33933.49
+P0310,30,Female,Arthritis,2024-02-21,2024-02-25,4,City Hospital,Rheumatology,Dr. Rao,Elective,Care Health,16610.75
+P0311,18,Female,Asthma,2025-02-27,2025-03-14,15,Hope Hospital,General Medicine,Dr. Shah,Elective,ICICI Lombard,16069.59
+P0312,61,Male,Heart Disease,2024-06-10,2024-06-11,1,Green Valley Hospital,Cardiology,Dr. Shah,Elective,HDFC ERGO,74498.49
+P0313,12,Female,Asthma,2024-10-21,2024-11-05,15,Hope Hospital,Pulmonology,Dr. Deshmukh,Emergency,Niva Bupa,20710.7
+P0314,5,Male,Hypertension,2024-02-08,2024-02-26,18,Central Care Hospital,Cardiology,Dr. Sharma,Urgent,HDFC ERGO,22771.45
+P0315,5,Female,Arthritis,2024-07-09,2024-07-26,17,Sunrise Medical Center,Rheumatology,Dr. Mehta,Elective,Star Health,27816.64
+P0316,37,Male,Flu,2025-08-04,2025-08-20,16,Hope Hospital,General Medicine,Dr. Patel,Emergency,Star Health,15513.07
+P0317,65,Male,Heart Disease,2025-06-20,2025-06-30,10,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Elective,HDFC ERGO,41654.8
+P0318,83,Male,Diabetes,2024-07-16,2024-07-27,11,Green Valley Hospital,Endocrinology,Dr. Rao,Emergency,ICICI Lombard,30007.96
+P0319,87,Female,Arthritis,2024-01-15,2024-01-24,9,Green Valley Hospital,Rheumatology,Dr. Kulkarni,Emergency,ICICI Lombard,23922.52
+P0320,66,Male,Arthritis,2025-09-17,2025-10-06,19,City Hospital,Rheumatology,Dr. Mehta,Elective,Niva Bupa,26231.84
+P0321,62,Male,Arthritis,2025-02-14,2025-02-19,5,Green Valley Hospital,Orthopedics,Dr. Shah,Emergency,Star Health,38754.4
+P0322,35,Male,Asthma,2024-01-07,2024-01-25,18,Sunrise Medical Center,General Medicine,Dr. Deshmukh,Urgent,Niva Bupa,25486.93
+P0323,47,Female,Arthritis,2025-08-19,2025-08-28,9,City Hospital,Rheumatology,Dr. Kulkarni,Urgent,HDFC ERGO,19762.58
+P0324,88,Male,Diabetes,2025-11-14,2025-11-25,11,City Hospital,Endocrinology,Dr. Joshi,Urgent,Star Health,16099.91
+P0325,18,Male,Asthma,2025-10-16,2025-10-21,5,Green Valley Hospital,General Medicine,Dr. Deshmukh,Urgent,Niva Bupa,20914.99
+P0326,90,Male,Arthritis,2025-04-10,2025-04-15,5,Hope Hospital,Rheumatology,Dr. Mehta,Elective,Niva Bupa,18978.0
+P0327,77,Female,Hypertension,2025-11-11,2025-11-17,6,Hope Hospital,General Medicine,Dr. Sharma,Elective,Niva Bupa,17914.1
+P0328,73,Female,Flu,2025-04-02,2025-04-13,11,City Hospital,Pulmonology,Dr. Patel,Elective,Star Health,5699.86
+P0329,22,Male,Flu,2025-07-14,2025-07-15,1,Hope Hospital,Pulmonology,Dr. Kulkarni,Emergency,ICICI Lombard,11656.74
+P0330,63,Female,Diabetes,2025-03-28,2025-04-06,9,Hope Hospital,General Medicine,Dr. Shah,Elective,Niva Bupa,22023.62
+P0331,59,Female,Diabetes,2025-04-01,2025-04-09,8,Hope Hospital,Endocrinology,Dr. Rao,Urgent,Niva Bupa,21954.38
+P0332,51,Male,Arthritis,2025-04-18,2025-04-29,11,City Hospital,Orthopedics,Dr. Patel,Elective,ICICI Lombard,24572.48
+P0333,90,Female,Flu,2024-08-11,2024-08-14,3,Hope Hospital,Pulmonology,Dr. Joshi,Emergency,HDFC ERGO,10680.75
+P0334,37,Male,Diabetes,2024-03-02,2024-03-21,19,Green Valley Hospital,Endocrinology,Dr. Rao,Elective,Star Health,18497.83
+P0335,54,Male,Arthritis,2024-05-18,2024-06-02,15,Central Care Hospital,Rheumatology,Dr. Patel,Elective,ICICI Lombard,23334.09
+P0336,85,Female,Heart Disease,2025-04-04,2025-04-18,14,Sunrise Medical Center,Cardiology,Dr. Sharma,Urgent,HDFC ERGO,75658.66
+P0337,17,Female,Hypertension,2024-05-01,2024-05-03,2,City Hospital,General Medicine,Dr. Joshi,Elective,HDFC ERGO,14466.7
+P0338,55,Male,Asthma,2024-01-24,2024-02-02,9,Green Valley Hospital,General Medicine,Dr. Patel,Urgent,Care Health,30999.46
+P0339,15,Female,Heart Disease,2024-09-10,2024-09-17,7,Central Care Hospital,Cardiology,Dr. Mehta,Emergency,HDFC ERGO,64636.09
+P0340,77,Female,Diabetes,2025-09-21,2025-10-01,10,Central Care Hospital,Endocrinology,Dr. Kulkarni,Emergency,HDFC ERGO,17103.14
+P0341,6,Male,Arthritis,2025-09-04,2025-09-11,7,Central Care Hospital,Orthopedics,Dr. Kulkarni,Elective,Care Health,13778.82
+P0342,8,Female,Flu,2024-08-27,2024-09-14,18,Hope Hospital,Pulmonology,Dr. Joshi,Emergency,Niva Bupa,14482.63
+P0343,41,Male,Hypertension,2024-10-23,2024-10-26,3,Green Valley Hospital,General Medicine,Dr. Mehta,Elective,Care Health,18528.21
+P0344,53,Male,Hypertension,2024-11-05,2024-11-20,15,Sunrise Medical Center,General Medicine,Dr. Patel,Elective,Niva Bupa,16005.01
+P0345,23,Male,Flu,2024-03-03,2024-03-08,5,Hope Hospital,General Medicine,Dr. Mehta,Elective,ICICI Lombard,10830.17
+P0346,86,Male,Diabetes,2025-05-22,2025-05-25,3,Hope Hospital,Endocrinology,Dr. Patel,Elective,Star Health,25258.84
+P0347,49,Female,Arthritis,2024-11-22,2024-12-05,13,Hope Hospital,Orthopedics,Dr. Patel,Urgent,Care Health,17695.6
+P0348,19,Male,Hypertension,2025-04-29,2025-05-17,18,City Hospital,Cardiology,Dr. Kulkarni,Elective,Niva Bupa,13358.84
+P0349,18,Male,Heart Disease,2025-07-29,2025-08-05,7,Green Valley Hospital,Cardiothoracic,Dr. Shah,Elective,ICICI Lombard,60270.62
+P0350,58,Male,Hypertension,2024-09-18,2024-10-08,20,City Hospital,Cardiology,Dr. Joshi,Emergency,ICICI Lombard,14443.44
+P0351,49,Female,Arthritis,2025-07-02,2025-07-22,20,City Hospital,Rheumatology,Dr. Deshmukh,Elective,HDFC ERGO,13824.59
+P0352,62,Female,Flu,2024-07-11,2024-07-22,11,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Elective,ICICI Lombard,8776.64
+P0353,16,Male,Diabetes,2024-11-06,2024-11-19,13,Green Valley Hospital,Endocrinology,Dr. Deshmukh,Emergency,Care Health,19489.06
+P0354,31,Male,Flu,2025-12-13,2025-12-30,17,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Elective,ICICI Lombard,7738.45
+P0355,34,Male,Heart Disease,2025-01-24,2025-01-28,4,Hope Hospital,Cardiology,Dr. Mehta,Urgent,ICICI Lombard,59291.03
+P0356,61,Male,Heart Disease,2025-05-24,2025-06-07,14,Green Valley Hospital,Cardiology,Dr. Patel,Emergency,Niva Bupa,106552.82
+P0357,29,Female,Asthma,2025-01-14,2025-01-20,6,City Hospital,General Medicine,Dr. Rao,Urgent,Star Health,27830.5
+P0358,54,Male,Flu,2024-09-24,2024-09-27,3,Green Valley Hospital,Pulmonology,Dr. Mehta,Elective,ICICI Lombard,8906.51
+P0359,32,Male,Asthma,2024-07-19,2024-07-20,1,Hope Hospital,General Medicine,Dr. Shah,Emergency,Niva Bupa,32843.2
+P0360,63,Male,Arthritis,2025-11-01,2025-11-10,9,Central Care Hospital,Rheumatology,Dr. Joshi,Emergency,ICICI Lombard,34038.59
+P0361,70,Male,Arthritis,2024-06-21,2024-07-08,17,Green Valley Hospital,Orthopedics,Dr. Kulkarni,Elective,Niva Bupa,15708.25
+P0362,10,Female,Arthritis,2025-07-09,2025-07-13,4,City Hospital,Orthopedics,Dr. Kulkarni,Elective,Niva Bupa,21383.11
+P0363,20,Female,Hypertension,2025-02-26,2025-02-28,2,Green Valley Hospital,Cardiology,Dr. Deshmukh,Elective,Star Health,12527.2
+P0364,86,Male,Heart Disease,2025-06-01,2025-06-09,8,Central Care Hospital,Cardiothoracic,Dr. Joshi,Urgent,Care Health,72374.96
+P0365,3,Male,Diabetes,2024-01-17,2024-01-28,11,Hope Hospital,General Medicine,Dr. Shah,Urgent,ICICI Lombard,20266.77
+P0366,56,Female,Diabetes,2024-10-20,2024-10-26,6,City Hospital,General Medicine,Dr. Patel,Urgent,ICICI Lombard,25011.55
+P0367,68,Male,Flu,2024-04-08,2024-04-18,10,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Emergency,Niva Bupa,8678.29
+P0368,59,Female,Heart Disease,2024-09-30,2024-10-16,16,Green Valley Hospital,Cardiology,Dr. Mehta,Emergency,ICICI Lombard,105244.79
+P0369,84,Female,Arthritis,2024-11-03,2024-11-20,17,City Hospital,Rheumatology,Dr. Sharma,Elective,Care Health,14289.87
+P0370,82,Female,Heart Disease,2025-02-19,2025-03-06,15,Green Valley Hospital,Cardiology,Dr. Joshi,Urgent,HDFC ERGO,65198.36
+P0371,43,Female,Heart Disease,2024-03-25,2024-04-06,12,Hope Hospital,Cardiology,Dr. Kulkarni,Elective,ICICI Lombard,64125.92
+P0372,73,Male,Hypertension,2024-02-13,2024-02-20,7,Sunrise Medical Center,General Medicine,Dr. Mehta,Emergency,HDFC ERGO,27225.99
+P0373,70,Female,Diabetes,2024-02-17,2024-02-19,2,Green Valley Hospital,General Medicine,Dr. Shah,Elective,Niva Bupa,15737.37
+P0374,51,Female,Diabetes,2024-11-18,2024-11-20,2,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,ICICI Lombard,20153.32
+P0375,50,Male,Flu,2024-06-15,2024-06-27,12,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,ICICI Lombard,14231.38
+P0376,45,Female,Arthritis,2024-05-23,2024-05-25,2,City Hospital,Orthopedics,Dr. Deshmukh,Elective,Care Health,21012.69
+P0377,79,Male,Hypertension,2025-03-23,2025-03-29,6,Sunrise Medical Center,Cardiology,Dr. Mehta,Elective,Star Health,13837.11
+P0378,63,Female,Arthritis,2024-01-31,2024-02-20,20,Sunrise Medical Center,Rheumatology,Dr. Shah,Emergency,Niva Bupa,38989.85
+P0379,85,Male,Heart Disease,2025-07-20,2025-08-05,16,City Hospital,Cardiology,Dr. Rao,Urgent,Care Health,75505.06
+P0380,11,Male,Asthma,2025-09-25,2025-10-10,15,Green Valley Hospital,Pulmonology,Dr. Patel,Elective,HDFC ERGO,26850.71
+P0381,50,Male,Arthritis,2025-01-24,2025-02-05,12,Sunrise Medical Center,Orthopedics,Dr. Kulkarni,Elective,ICICI Lombard,15468.43
+P0382,47,Male,Diabetes,2024-04-19,2024-05-04,15,City Hospital,Endocrinology,Dr. Mehta,Emergency,Star Health,21787.72
+P0383,72,Male,Diabetes,2024-05-15,2024-05-25,10,City Hospital,Endocrinology,Dr. Patel,Emergency,ICICI Lombard,24520.52
+P0384,77,Male,Diabetes,2024-01-27,2024-02-13,17,Central Care Hospital,General Medicine,Dr. Mehta,Urgent,Care Health,14996.14
+P0385,72,Female,Asthma,2024-01-13,2024-01-31,18,Hope Hospital,Pulmonology,Dr. Rao,Urgent,Star Health,32215.38
+P0386,35,Male,Hypertension,2025-06-17,2025-07-03,16,Sunrise Medical Center,General Medicine,Dr. Patel,Elective,HDFC ERGO,11784.02
+P0387,54,Male,Hypertension,2025-05-19,2025-06-06,18,Central Care Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,20204.26
+P0388,81,Male,Asthma,2024-03-19,2024-03-22,3,Hope Hospital,Pulmonology,Dr. Joshi,Emergency,Care Health,25163.98
+P0389,1,Male,Hypertension,2025-09-23,2025-09-25,2,Sunrise Medical Center,Cardiology,Dr. Mehta,Urgent,ICICI Lombard,13082.26
+P0390,43,Male,Heart Disease,2025-09-27,2025-09-30,3,Hope Hospital,Cardiology,Dr. Mehta,Elective,Star Health,50249.84
+P0391,26,Male,Asthma,2024-05-19,2024-05-20,1,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Emergency,Care Health,41812.35
+P0392,89,Male,Heart Disease,2024-06-30,2024-07-17,17,Hope Hospital,Cardiology,Dr. Sharma,Elective,Niva Bupa,48573.72
+P0393,51,Male,Asthma,2024-09-05,2024-09-09,4,City Hospital,General Medicine,Dr. Patel,Urgent,ICICI Lombard,32970.85
+P0394,88,Female,Hypertension,2025-07-31,2025-08-02,2,Central Care Hospital,General Medicine,Dr. Mehta,Urgent,HDFC ERGO,18742.18
+P0395,89,Female,Hypertension,2025-12-26,2025-12-31,5,Central Care Hospital,Cardiology,Dr. Rao,Urgent,Care Health,15232.87
+P0396,33,Female,Heart Disease,2025-11-20,2025-11-27,7,Central Care Hospital,Cardiology,Dr. Patel,Emergency,Care Health,66250.76
+P0397,75,Male,Diabetes,2025-01-21,2025-01-26,5,Hope Hospital,General Medicine,Dr. Kulkarni,Urgent,Niva Bupa,23356.78
+P0398,47,Female,Arthritis,2025-06-02,2025-06-04,2,City Hospital,Rheumatology,Dr. Kulkarni,Urgent,Niva Bupa,15626.48
+P0399,79,Female,Arthritis,2024-09-11,2024-10-01,20,Hope Hospital,Rheumatology,Dr. Sharma,Elective,Star Health,15661.42
+P0400,43,Male,Arthritis,2025-10-22,2025-10-29,7,City Hospital,Orthopedics,Dr. Sharma,Urgent,ICICI Lombard,32739.32
+P0401,67,Female,Diabetes,2024-01-11,2024-01-13,2,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,HDFC ERGO,25722.55
+P0402,89,Female,Heart Disease,2025-01-18,2025-02-01,14,Sunrise Medical Center,Cardiothoracic,Dr. Kulkarni,Urgent,HDFC ERGO,75498.01
+P0403,11,Female,Heart Disease,2024-01-26,2024-02-07,12,Green Valley Hospital,Cardiothoracic,Dr. Sharma,Emergency,Star Health,72971.44
+P0404,67,Male,Asthma,2024-12-22,2024-12-31,9,Sunrise Medical Center,Pulmonology,Dr. Joshi,Emergency,Care Health,37939.26
+P0405,41,Female,Diabetes,2025-05-02,2025-05-18,16,Sunrise Medical Center,Endocrinology,Dr. Patel,Urgent,Niva Bupa,24993.4
+P0406,83,Female,Arthritis,2024-02-15,2024-03-02,16,Green Valley Hospital,Rheumatology,Dr. Mehta,Emergency,Star Health,35892.29
+P0407,72,Male,Flu,2024-09-06,2024-09-09,3,Central Care Hospital,Pulmonology,Dr. Shah,Emergency,ICICI Lombard,8403.57
+P0408,85,Male,Heart Disease,2024-08-25,2024-08-30,5,Central Care Hospital,Cardiothoracic,Dr. Rao,Urgent,HDFC ERGO,50543.68
+P0409,76,Male,Arthritis,2024-01-30,2024-02-07,8,Central Care Hospital,Orthopedics,Dr. Joshi,Urgent,Star Health,18580.77
+P0410,9,Female,Arthritis,2024-01-05,2024-01-21,16,Hope Hospital,Orthopedics,Dr. Kulkarni,Emergency,Care Health,23562.25
+P0411,34,Male,Asthma,2024-07-10,2024-07-24,14,Hope Hospital,Pulmonology,Dr. Sharma,Emergency,ICICI Lombard,30176.4
+P0412,76,Female,Asthma,2025-10-16,2025-10-22,6,Sunrise Medical Center,General Medicine,Dr. Joshi,Urgent,Care Health,28817.88
+P0413,39,Female,Heart Disease,2024-12-26,2025-01-13,18,Green Valley Hospital,Cardiothoracic,Dr. Shah,Urgent,Care Health,82287.66
+P0414,48,Female,Diabetes,2024-11-16,2024-12-02,16,Hope Hospital,General Medicine,Dr. Shah,Emergency,Care Health,18068.49
+P0415,55,Female,Heart Disease,2025-02-01,2025-02-07,6,Central Care Hospital,Cardiology,Dr. Rao,Urgent,Care Health,70197.69
+P0416,23,Female,Flu,2025-10-12,2025-10-14,2,Central Care Hospital,General Medicine,Dr. Sharma,Elective,HDFC ERGO,9329.66
+P0417,80,Female,Hypertension,2024-10-22,2024-10-31,9,Sunrise Medical Center,General Medicine,Dr. Joshi,Emergency,Niva Bupa,26802.66
+P0418,72,Male,Heart Disease,2024-01-10,2024-01-22,12,Central Care Hospital,Cardiothoracic,Dr. Joshi,Emergency,Niva Bupa,96686.33
+P0419,63,Female,Heart Disease,2025-12-02,2025-12-10,8,City Hospital,Cardiothoracic,Dr. Kulkarni,Urgent,Care Health,83611.03
+P0420,5,Male,Diabetes,2025-08-01,2025-08-08,7,Green Valley Hospital,General Medicine,Dr. Mehta,Elective,Niva Bupa,14875.62
+P0421,64,Female,Asthma,2025-07-04,2025-07-07,3,Hope Hospital,General Medicine,Dr. Joshi,Emergency,Star Health,30170.96
+P0422,47,Female,Asthma,2024-04-26,2024-05-09,13,Central Care Hospital,General Medicine,Dr. Rao,Elective,Niva Bupa,28789.78
+P0423,84,Female,Hypertension,2025-07-13,2025-07-17,4,Sunrise Medical Center,General Medicine,Dr. Patel,Elective,Star Health,10979.0
+P0424,12,Male,Heart Disease,2024-02-03,2024-02-20,17,City Hospital,Cardiology,Dr. Sharma,Emergency,ICICI Lombard,99477.16
+P0425,45,Male,Hypertension,2024-08-30,2024-09-17,18,Green Valley Hospital,Cardiology,Dr. Rao,Elective,ICICI Lombard,16805.09
+P0426,8,Male,Hypertension,2025-09-22,2025-09-26,4,Hope Hospital,General Medicine,Dr. Shah,Elective,Star Health,19512.36
+P0427,38,Male,Flu,2024-10-14,2024-10-23,9,Hope Hospital,General Medicine,Dr. Sharma,Urgent,Niva Bupa,8362.09
+P0428,13,Female,Flu,2024-09-30,2024-10-10,10,Central Care Hospital,Pulmonology,Dr. Sharma,Elective,Care Health,9547.52
+P0429,17,Female,Asthma,2024-03-01,2024-03-08,7,Green Valley Hospital,General Medicine,Dr. Shah,Elective,Star Health,16533.23
+P0430,87,Male,Asthma,2025-12-29,2026-01-05,7,Central Care Hospital,General Medicine,Dr. Deshmukh,Elective,HDFC ERGO,27701.94
+P0431,49,Male,Flu,2024-05-25,2024-06-09,15,City Hospital,Pulmonology,Dr. Shah,Urgent,ICICI Lombard,10600.7
+P0432,89,Male,Diabetes,2025-10-10,2025-10-23,13,Central Care Hospital,Endocrinology,Dr. Rao,Urgent,Star Health,25871.73
+P0433,12,Male,Asthma,2025-05-14,2025-05-15,1,Sunrise Medical Center,Pulmonology,Dr. Patel,Urgent,Care Health,34031.69
+P0434,28,Male,Flu,2024-03-05,2024-03-07,2,Sunrise Medical Center,Pulmonology,Dr. Joshi,Urgent,Niva Bupa,13105.43
+P0435,73,Male,Asthma,2024-11-26,2024-11-29,3,Sunrise Medical Center,Pulmonology,Dr. Patel,Emergency,ICICI Lombard,33036.7
+P0436,59,Female,Diabetes,2025-11-29,2025-12-05,6,City Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,27967.93
+P0437,55,Female,Heart Disease,2024-06-10,2024-06-13,3,Green Valley Hospital,Cardiothoracic,Dr. Patel,Urgent,HDFC ERGO,91299.51
+P0438,36,Female,Asthma,2025-10-27,2025-11-02,6,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Emergency,Star Health,41466.56
+P0439,22,Female,Diabetes,2024-09-13,2024-09-15,2,Central Care Hospital,Endocrinology,Dr. Rao,Urgent,ICICI Lombard,28421.93
+P0440,55,Female,Asthma,2025-10-02,2025-10-15,13,City Hospital,General Medicine,Dr. Kulkarni,Elective,HDFC ERGO,27592.09
+P0441,29,Male,Hypertension,2024-01-02,2024-01-15,13,City Hospital,General Medicine,Dr. Kulkarni,Urgent,Niva Bupa,13043.76
+P0442,55,Female,Arthritis,2024-01-09,2024-01-23,14,Central Care Hospital,Rheumatology,Dr. Mehta,Emergency,ICICI Lombard,20154.83
+P0443,14,Female,Hypertension,2024-03-13,2024-03-17,4,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Urgent,ICICI Lombard,21297.03
+P0444,18,Female,Asthma,2025-01-11,2025-01-16,5,City Hospital,Pulmonology,Dr. Shah,Emergency,Care Health,37682.42
+P0445,57,Male,Flu,2025-06-27,2025-06-28,1,Green Valley Hospital,Pulmonology,Dr. Sharma,Emergency,Star Health,12636.17
+P0446,88,Male,Arthritis,2025-10-05,2025-10-16,11,Green Valley Hospital,Orthopedics,Dr. Patel,Emergency,Niva Bupa,26442.93
+P0447,50,Male,Diabetes,2024-03-29,2024-04-09,11,Central Care Hospital,General Medicine,Dr. Sharma,Emergency,Star Health,18189.18
+P0448,32,Male,Hypertension,2024-11-18,2024-12-07,19,City Hospital,Cardiology,Dr. Shah,Emergency,Care Health,23605.35
+P0449,25,Male,Asthma,2025-11-05,2025-11-13,8,Sunrise Medical Center,Pulmonology,Dr. Joshi,Emergency,ICICI Lombard,33725.58
+P0450,31,Male,Diabetes,2025-10-23,2025-10-28,5,Central Care Hospital,General Medicine,Dr. Deshmukh,Elective,Care Health,23130.4
+P0451,68,Female,Hypertension,2024-04-25,2024-05-13,18,Sunrise Medical Center,General Medicine,Dr. Rao,Urgent,Care Health,19408.73
+P0452,54,Male,Hypertension,2024-11-20,2024-11-25,5,Hope Hospital,General Medicine,Dr. Deshmukh,Urgent,Niva Bupa,22790.33
+P0453,10,Female,Hypertension,2025-11-30,2025-12-11,11,Hope Hospital,General Medicine,Dr. Kulkarni,Elective,Star Health,21203.44
+P0454,8,Male,Diabetes,2024-03-10,2024-03-11,1,Hope Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,16569.23
+P0455,55,Male,Arthritis,2024-10-20,2024-11-05,16,City Hospital,Orthopedics,Dr. Deshmukh,Elective,HDFC ERGO,25273.76
+P0456,11,Male,Flu,2025-10-17,2025-10-19,2,City Hospital,Pulmonology,Dr. Mehta,Urgent,ICICI Lombard,7103.73
+P0457,42,Male,Hypertension,2025-06-07,2025-06-10,3,Hope Hospital,General Medicine,Dr. Rao,Elective,Care Health,11614.53
+P0458,90,Male,Arthritis,2025-10-11,2025-10-20,9,Green Valley Hospital,Rheumatology,Dr. Mehta,Elective,Care Health,14057.84
+P0459,59,Female,Hypertension,2024-02-29,2024-03-14,14,Sunrise Medical Center,Cardiology,Dr. Rao,Emergency,ICICI Lombard,20201.13
+P0460,2,Female,Arthritis,2025-11-13,2025-11-25,12,City Hospital,Rheumatology,Dr. Rao,Elective,Star Health,15810.33
+P0461,34,Female,Heart Disease,2024-06-16,2024-07-01,15,Sunrise Medical Center,Cardiology,Dr. Rao,Elective,HDFC ERGO,58762.24
+P0462,16,Female,Arthritis,2024-05-09,2024-05-23,14,Sunrise Medical Center,Rheumatology,Dr. Kulkarni,Elective,HDFC ERGO,17300.23
+P0463,74,Female,Asthma,2025-03-15,2025-03-18,3,Central Care Hospital,General Medicine,Dr. Patel,Urgent,Star Health,21767.1
+P0464,73,Female,Flu,2025-04-11,2025-04-16,5,Sunrise Medical Center,Pulmonology,Dr. Rao,Urgent,HDFC ERGO,9657.13
+P0465,87,Female,Asthma,2024-06-10,2024-06-24,14,Green Valley Hospital,Pulmonology,Dr. Rao,Elective,Niva Bupa,30039.12
+P0466,32,Female,Diabetes,2025-06-05,2025-06-17,12,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,ICICI Lombard,32570.33
+P0467,5,Male,Heart Disease,2025-01-07,2025-01-12,5,Green Valley Hospital,Cardiology,Dr. Kulkarni,Elective,Niva Bupa,43624.28
+P0468,35,Female,Hypertension,2024-11-25,2024-12-04,9,Hope Hospital,Cardiology,Dr. Shah,Urgent,ICICI Lombard,21152.47
+P0469,23,Female,Diabetes,2025-01-16,2025-02-04,19,Hope Hospital,General Medicine,Dr. Mehta,Urgent,HDFC ERGO,28391.14
+P0470,37,Male,Heart Disease,2024-02-17,2024-02-20,3,Sunrise Medical Center,Cardiothoracic,Dr. Joshi,Emergency,ICICI Lombard,75889.09
+P0471,38,Male,Flu,2024-03-29,2024-04-05,7,Hope Hospital,General Medicine,Dr. Kulkarni,Urgent,Niva Bupa,8695.25
+P0472,26,Female,Heart Disease,2024-09-05,2024-09-23,18,Green Valley Hospital,Cardiothoracic,Dr. Joshi,Urgent,Star Health,90288.5
+P0473,82,Female,Heart Disease,2024-01-07,2024-01-11,4,Sunrise Medical Center,Cardiothoracic,Dr. Patel,Emergency,HDFC ERGO,80430.28
+P0474,40,Female,Arthritis,2024-01-02,2024-01-06,4,Green Valley Hospital,Rheumatology,Dr. Kulkarni,Urgent,ICICI Lombard,28530.72
+P0475,19,Male,Hypertension,2025-06-26,2025-07-05,9,City Hospital,General Medicine,Dr. Mehta,Urgent,Care Health,24476.85
+P0476,90,Male,Hypertension,2024-02-14,2024-02-27,13,Central Care Hospital,General Medicine,Dr. Deshmukh,Elective,Niva Bupa,15987.11
+P0477,51,Female,Flu,2024-03-27,2024-04-02,6,Hope Hospital,General Medicine,Dr. Patel,Emergency,Care Health,8173.56
+P0478,31,Male,Diabetes,2025-08-04,2025-08-06,2,Sunrise Medical Center,Endocrinology,Dr. Shah,Urgent,Niva Bupa,29422.45
+P0479,41,Male,Heart Disease,2024-11-18,2024-11-25,7,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Elective,Star Health,68105.53
+P0480,75,Female,Diabetes,2024-08-27,2024-09-02,6,Green Valley Hospital,Endocrinology,Dr. Kulkarni,Elective,Care Health,13660.01
+P0481,16,Male,Hypertension,2024-04-18,2024-04-29,11,Green Valley Hospital,General Medicine,Dr. Kulkarni,Urgent,Care Health,15546.16
+P0482,12,Female,Asthma,2025-04-07,2025-04-24,17,Sunrise Medical Center,General Medicine,Dr. Mehta,Urgent,Niva Bupa,33699.24
+P0483,42,Female,Arthritis,2025-12-22,2026-01-09,18,City Hospital,Orthopedics,Dr. Rao,Urgent,Niva Bupa,18906.38
+P0484,7,Male,Hypertension,2025-12-29,2026-01-06,8,Sunrise Medical Center,Cardiology,Dr. Shah,Elective,Care Health,14504.93
+P0485,72,Female,Diabetes,2024-06-27,2024-07-02,5,City Hospital,General Medicine,Dr. Shah,Elective,Niva Bupa,24006.26
+P0486,2,Female,Diabetes,2025-04-18,2025-05-04,16,Green Valley Hospital,General Medicine,Dr. Sharma,Elective,ICICI Lombard,13713.02
+P0487,81,Female,Hypertension,2024-05-13,2024-05-17,4,Hope Hospital,General Medicine,Dr. Mehta,Elective,Niva Bupa,14216.88
+P0488,9,Female,Asthma,2025-08-23,2025-09-05,13,Central Care Hospital,Pulmonology,Dr. Mehta,Elective,Niva Bupa,15619.77
+P0489,43,Female,Diabetes,2024-05-11,2024-05-18,7,City Hospital,Endocrinology,Dr. Patel,Elective,Niva Bupa,23642.73
+P0490,51,Male,Diabetes,2025-04-17,2025-04-24,7,City Hospital,Endocrinology,Dr. Sharma,Emergency,Care Health,26951.31
+P0491,24,Male,Arthritis,2025-01-26,2025-02-14,19,Sunrise Medical Center,Orthopedics,Dr. Mehta,Urgent,Star Health,21462.56
+P0492,32,Male,Hypertension,2025-04-01,2025-04-06,5,Central Care Hospital,Cardiology,Dr. Shah,Emergency,Care Health,23193.16
+P0493,50,Female,Flu,2025-02-25,2025-03-15,18,Central Care Hospital,Pulmonology,Dr. Joshi,Urgent,Niva Bupa,6625.63
+P0494,81,Female,Arthritis,2024-07-23,2024-08-03,11,Central Care Hospital,Orthopedics,Dr. Patel,Elective,Care Health,21413.02
+P0495,45,Male,Asthma,2025-12-31,2026-01-04,4,Central Care Hospital,General Medicine,Dr. Rao,Urgent,Niva Bupa,32261.25
+P0496,4,Male,Hypertension,2024-10-03,2024-10-05,2,City Hospital,Cardiology,Dr. Rao,Emergency,ICICI Lombard,22835.78
+P0497,30,Female,Flu,2025-04-28,2025-04-30,2,City Hospital,General Medicine,Dr. Joshi,Urgent,ICICI Lombard,10278.16
+P0498,8,Female,Arthritis,2024-09-10,2024-09-16,6,Hope Hospital,Rheumatology,Dr. Rao,Emergency,Care Health,29077.69
+P0499,23,Female,Asthma,2025-02-01,2025-02-20,19,Green Valley Hospital,Pulmonology,Dr. Patel,Elective,ICICI Lombard,31751.14
+P0500,76,Female,Asthma,2025-08-29,2025-09-08,10,Sunrise Medical Center,General Medicine,Dr. Patel,Elective,Care Health,26578.23
+P0501,85,Male,Diabetes,2024-10-17,2024-11-06,20,Green Valley Hospital,Endocrinology,Dr. Mehta,Urgent,Care Health,22094.43
+P0502,47,Female,Heart Disease,2025-04-16,2025-04-22,6,Hope Hospital,Cardiology,Dr. Patel,Elective,Star Health,68938.7
+P0503,43,Female,Flu,2024-09-24,2024-10-04,10,Green Valley Hospital,General Medicine,Dr. Sharma,Urgent,ICICI Lombard,12537.77
+P0504,20,Female,Heart Disease,2025-11-07,2025-11-17,10,Central Care Hospital,Cardiothoracic,Dr. Deshmukh,Emergency,ICICI Lombard,96424.84
+P0505,31,Female,Arthritis,2025-06-25,2025-07-01,6,Central Care Hospital,Rheumatology,Dr. Kulkarni,Emergency,ICICI Lombard,19875.74
+P0506,14,Female,Asthma,2024-05-18,2024-05-22,4,Central Care Hospital,Pulmonology,Dr. Joshi,Elective,Niva Bupa,19081.63
+P0507,62,Female,Diabetes,2025-07-19,2025-07-28,9,Hope Hospital,Endocrinology,Dr. Joshi,Emergency,HDFC ERGO,30859.55
+P0508,79,Female,Arthritis,2025-10-06,2025-10-14,8,Green Valley Hospital,Orthopedics,Dr. Kulkarni,Emergency,Care Health,29399.43
+P0509,40,Female,Hypertension,2024-09-27,2024-10-01,4,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,19125.99
+P0510,81,Female,Hypertension,2025-03-08,2025-03-16,8,City Hospital,General Medicine,Dr. Mehta,Urgent,Star Health,20140.04
+P0511,12,Female,Heart Disease,2024-01-14,2024-01-25,11,Central Care Hospital,Cardiothoracic,Dr. Sharma,Elective,Niva Bupa,61906.45
+P0512,80,Male,Arthritis,2025-06-23,2025-07-09,16,Sunrise Medical Center,Rheumatology,Dr. Mehta,Elective,Niva Bupa,19245.83
+P0513,1,Male,Arthritis,2025-11-12,2025-11-28,16,Hope Hospital,Rheumatology,Dr. Deshmukh,Urgent,Care Health,19932.94
+P0514,73,Female,Arthritis,2024-12-26,2024-12-31,5,Central Care Hospital,Rheumatology,Dr. Mehta,Urgent,Niva Bupa,25819.97
+P0515,88,Male,Flu,2025-08-09,2025-08-13,4,Hope Hospital,Pulmonology,Dr. Shah,Emergency,ICICI Lombard,13620.36
+P0516,36,Female,Heart Disease,2024-09-23,2024-09-24,1,Green Valley Hospital,Cardiothoracic,Dr. Mehta,Emergency,HDFC ERGO,48895.65
+P0517,62,Female,Asthma,2024-08-14,2024-09-01,18,Central Care Hospital,General Medicine,Dr. Shah,Elective,Star Health,17411.32
+P0518,71,Female,Asthma,2025-09-29,2025-10-07,8,Green Valley Hospital,General Medicine,Dr. Patel,Emergency,Care Health,21116.85
+P0519,6,Female,Asthma,2024-09-02,2024-09-13,11,Hope Hospital,Pulmonology,Dr. Deshmukh,Urgent,HDFC ERGO,23386.1
+P0520,25,Male,Diabetes,2025-05-20,2025-06-04,15,Sunrise Medical Center,General Medicine,Dr. Mehta,Urgent,ICICI Lombard,17037.64
+P0521,16,Male,Heart Disease,2024-01-20,2024-02-08,19,City Hospital,Cardiology,Dr. Mehta,Urgent,ICICI Lombard,55287.88
+P0522,76,Male,Arthritis,2024-01-01,2024-01-20,19,Hope Hospital,Orthopedics,Dr. Rao,Urgent,Niva Bupa,28696.64
+P0523,3,Male,Flu,2024-05-03,2024-05-22,19,Sunrise Medical Center,Pulmonology,Dr. Sharma,Elective,Care Health,11586.61
+P0524,44,Male,Asthma,2025-04-01,2025-04-14,13,Green Valley Hospital,General Medicine,Dr. Deshmukh,Urgent,Star Health,22666.62
+P0525,61,Female,Asthma,2024-11-11,2024-11-15,4,Central Care Hospital,General Medicine,Dr. Rao,Emergency,Care Health,23086.83
+P0526,48,Male,Flu,2024-11-16,2024-12-06,20,Hope Hospital,Pulmonology,Dr. Patel,Elective,Care Health,9652.47
+P0527,6,Female,Arthritis,2025-05-02,2025-05-13,11,City Hospital,Orthopedics,Dr. Joshi,Elective,ICICI Lombard,22908.14
+P0528,65,Male,Diabetes,2024-03-29,2024-04-05,7,City Hospital,General Medicine,Dr. Rao,Elective,Niva Bupa,20992.81
+P0529,59,Female,Hypertension,2025-05-11,2025-05-13,2,Central Care Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,18795.13
+P0530,39,Male,Hypertension,2025-07-01,2025-07-21,20,Hope Hospital,General Medicine,Dr. Sharma,Urgent,Care Health,19076.49
+P0531,47,Male,Diabetes,2025-01-12,2025-01-23,11,Hope Hospital,General Medicine,Dr. Patel,Emergency,ICICI Lombard,33840.19
+P0532,50,Female,Heart Disease,2024-11-18,2024-11-30,12,Hope Hospital,Cardiology,Dr. Sharma,Elective,Star Health,69028.34
+P0533,77,Female,Heart Disease,2024-01-12,2024-01-17,5,City Hospital,Cardiology,Dr. Sharma,Elective,HDFC ERGO,40594.07
+P0534,34,Female,Arthritis,2024-10-17,2024-10-21,4,City Hospital,Rheumatology,Dr. Sharma,Emergency,HDFC ERGO,22860.55
+P0535,85,Male,Hypertension,2025-10-12,2025-10-16,4,Central Care Hospital,Cardiology,Dr. Joshi,Elective,Star Health,13714.02
+P0536,2,Male,Flu,2025-11-04,2025-11-07,3,Central Care Hospital,Pulmonology,Dr. Deshmukh,Urgent,Star Health,9440.62
+P0537,78,Female,Heart Disease,2025-05-25,2025-05-29,4,Central Care Hospital,Cardiothoracic,Dr. Sharma,Emergency,Niva Bupa,72611.84
+P0538,32,Male,Asthma,2025-05-13,2025-05-27,14,City Hospital,Pulmonology,Dr. Sharma,Urgent,Star Health,25153.79
+P0539,87,Male,Flu,2025-07-28,2025-08-14,17,Sunrise Medical Center,Pulmonology,Dr. Shah,Elective,Care Health,11070.89
+P0540,68,Male,Arthritis,2025-07-22,2025-08-07,16,Central Care Hospital,Rheumatology,Dr. Sharma,Urgent,HDFC ERGO,25778.52
+P0541,9,Male,Hypertension,2024-08-28,2024-09-02,5,Hope Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,13087.58
+P0542,63,Female,Flu,2025-04-07,2025-04-25,18,Central Care Hospital,Pulmonology,Dr. Patel,Emergency,Niva Bupa,12198.4
+P0543,45,Male,Arthritis,2025-05-14,2025-05-25,11,Central Care Hospital,Rheumatology,Dr. Shah,Elective,Star Health,28832.64
+P0544,24,Female,Asthma,2025-08-04,2025-08-13,9,Sunrise Medical Center,Pulmonology,Dr. Sharma,Emergency,HDFC ERGO,24835.71
+P0545,28,Female,Flu,2025-07-03,2025-07-05,2,Hope Hospital,General Medicine,Dr. Kulkarni,Emergency,ICICI Lombard,12834.02
+P0546,90,Male,Hypertension,2024-07-31,2024-08-04,4,Sunrise Medical Center,Cardiology,Dr. Deshmukh,Emergency,Care Health,14613.19
+P0547,66,Female,Diabetes,2025-07-13,2025-07-24,11,Hope Hospital,General Medicine,Dr. Shah,Elective,ICICI Lombard,17538.99
+P0548,77,Male,Flu,2024-09-06,2024-09-20,14,Hope Hospital,Pulmonology,Dr. Kulkarni,Emergency,Star Health,11240.09
+P0549,81,Male,Diabetes,2025-05-11,2025-05-26,15,Green Valley Hospital,Endocrinology,Dr. Kulkarni,Urgent,ICICI Lombard,24222.12
+P0550,26,Female,Heart Disease,2024-10-04,2024-10-10,6,Central Care Hospital,Cardiology,Dr. Sharma,Elective,Niva Bupa,74957.5
+P0551,37,Female,Flu,2025-03-24,2025-03-28,4,Hope Hospital,General Medicine,Dr. Joshi,Elective,Star Health,8978.59
+P0552,33,Female,Heart Disease,2024-06-03,2024-06-17,14,Sunrise Medical Center,Cardiothoracic,Dr. Shah,Emergency,Care Health,97493.52
+P0553,65,Male,Heart Disease,2024-12-20,2024-12-24,4,Sunrise Medical Center,Cardiology,Dr. Sharma,Elective,Care Health,67795.61
+P0554,68,Male,Arthritis,2025-01-30,2025-02-02,3,Sunrise Medical Center,Orthopedics,Dr. Kulkarni,Elective,Care Health,21532.77
+P0555,31,Male,Hypertension,2025-07-24,2025-07-30,6,Central Care Hospital,General Medicine,Dr. Sharma,Urgent,Niva Bupa,24901.26
+P0556,12,Female,Arthritis,2024-07-08,2024-07-12,4,City Hospital,Orthopedics,Dr. Mehta,Urgent,ICICI Lombard,30991.88
+P0557,47,Male,Diabetes,2024-01-03,2024-01-07,4,Green Valley Hospital,Endocrinology,Dr. Shah,Elective,ICICI Lombard,16324.59
+P0558,32,Male,Flu,2024-09-20,2024-10-03,13,Green Valley Hospital,Pulmonology,Dr. Shah,Elective,ICICI Lombard,6520.65
+P0559,68,Female,Heart Disease,2024-01-03,2024-01-21,18,Green Valley Hospital,Cardiothoracic,Dr. Patel,Emergency,Care Health,72206.31
+P0560,62,Male,Hypertension,2024-07-06,2024-07-15,9,Hope Hospital,Cardiology,Dr. Rao,Emergency,Niva Bupa,21977.67
+P0561,83,Male,Hypertension,2024-12-21,2024-12-31,10,Hope Hospital,General Medicine,Dr. Rao,Urgent,Star Health,17340.6
+P0562,31,Male,Flu,2025-03-21,2025-04-02,12,City Hospital,Pulmonology,Dr. Patel,Emergency,Star Health,15295.04
+P0563,7,Female,Arthritis,2025-01-14,2025-01-26,12,Sunrise Medical Center,Rheumatology,Dr. Patel,Elective,Star Health,18600.59
+P0564,3,Male,Asthma,2025-09-20,2025-10-08,18,Central Care Hospital,Pulmonology,Dr. Mehta,Elective,Care Health,15620.49
+P0565,61,Female,Asthma,2024-01-11,2024-01-20,9,City Hospital,Pulmonology,Dr. Rao,Urgent,Niva Bupa,35134.98
+P0566,25,Female,Asthma,2024-08-23,2024-08-26,3,City Hospital,Pulmonology,Dr. Kulkarni,Emergency,Niva Bupa,27279.74
+P0567,81,Female,Arthritis,2024-07-08,2024-07-28,20,City Hospital,Orthopedics,Dr. Joshi,Emergency,HDFC ERGO,39078.38
+P0568,77,Female,Heart Disease,2025-08-07,2025-08-18,11,Central Care Hospital,Cardiology,Dr. Patel,Emergency,Niva Bupa,92848.2
+P0569,32,Male,Heart Disease,2024-05-31,2024-06-16,16,Hope Hospital,Cardiology,Dr. Patel,Emergency,HDFC ERGO,88483.0
+P0570,79,Female,Hypertension,2024-03-23,2024-03-25,2,City Hospital,Cardiology,Dr. Sharma,Emergency,Niva Bupa,28274.49
+P0571,3,Male,Heart Disease,2025-05-07,2025-05-24,17,Green Valley Hospital,Cardiothoracic,Dr. Deshmukh,Elective,HDFC ERGO,52919.74
+P0572,35,Female,Diabetes,2024-09-23,2024-09-30,7,Hope Hospital,General Medicine,Dr. Sharma,Elective,HDFC ERGO,18191.42
+P0573,34,Female,Arthritis,2024-08-09,2024-08-18,9,Sunrise Medical Center,Orthopedics,Dr. Kulkarni,Emergency,Care Health,36220.56
+P0574,72,Female,Arthritis,2025-10-07,2025-10-08,1,Green Valley Hospital,Orthopedics,Dr. Kulkarni,Emergency,Star Health,27091.15
+P0575,59,Male,Heart Disease,2024-12-22,2025-01-11,20,City Hospital,Cardiothoracic,Dr. Sharma,Urgent,Care Health,72502.24
+P0576,23,Female,Heart Disease,2025-04-23,2025-05-11,18,Central Care Hospital,Cardiothoracic,Dr. Sharma,Elective,ICICI Lombard,49107.3
+P0577,18,Male,Asthma,2024-11-12,2024-11-20,8,City Hospital,Pulmonology,Dr. Mehta,Elective,ICICI Lombard,24388.55
+P0578,88,Female,Asthma,2024-02-06,2024-02-25,19,Central Care Hospital,General Medicine,Dr. Sharma,Emergency,Star Health,25452.44
+P0579,28,Female,Heart Disease,2025-10-28,2025-11-07,10,Central Care Hospital,Cardiology,Dr. Kulkarni,Urgent,ICICI Lombard,52316.31
+P0580,85,Female,Flu,2025-02-24,2025-03-04,8,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,HDFC ERGO,9175.98
+P0581,56,Male,Flu,2024-01-13,2024-02-01,19,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,ICICI Lombard,9172.32
+P0582,54,Female,Flu,2024-08-07,2024-08-17,10,Sunrise Medical Center,General Medicine,Dr. Mehta,Elective,Star Health,9904.74
+P0583,58,Female,Diabetes,2024-12-03,2024-12-23,20,Central Care Hospital,Endocrinology,Dr. Deshmukh,Emergency,Star Health,20286.51
+P0584,88,Male,Diabetes,2025-04-08,2025-04-11,3,Hope Hospital,General Medicine,Dr. Rao,Elective,ICICI Lombard,20055.08
+P0585,15,Female,Hypertension,2025-12-04,2025-12-08,4,City Hospital,General Medicine,Dr. Kulkarni,Emergency,Niva Bupa,18774.14
+P0586,2,Female,Hypertension,2024-12-04,2024-12-23,19,Sunrise Medical Center,Cardiology,Dr. Shah,Elective,HDFC ERGO,20833.03
+P0587,78,Female,Hypertension,2024-02-13,2024-02-14,1,Central Care Hospital,General Medicine,Dr. Patel,Emergency,Care Health,18767.61
+P0588,82,Female,Flu,2025-02-27,2025-03-15,16,City Hospital,General Medicine,Dr. Rao,Emergency,Niva Bupa,13742.1
+P0589,86,Female,Heart Disease,2024-09-26,2024-09-27,1,Green Valley Hospital,Cardiothoracic,Dr. Shah,Emergency,Care Health,99869.46
+P0590,29,Female,Arthritis,2024-03-29,2024-04-01,3,Sunrise Medical Center,Orthopedics,Dr. Patel,Emergency,HDFC ERGO,27579.46
+P0591,53,Female,Arthritis,2025-06-28,2025-07-07,9,Green Valley Hospital,Rheumatology,Dr. Joshi,Elective,Care Health,16945.5
+P0592,55,Female,Heart Disease,2025-07-18,2025-08-03,16,City Hospital,Cardiothoracic,Dr. Joshi,Urgent,Care Health,45962.6
+P0593,24,Male,Heart Disease,2025-01-24,2025-02-11,18,Green Valley Hospital,Cardiology,Dr. Deshmukh,Emergency,Care Health,50424.95
+P0594,90,Male,Diabetes,2025-03-20,2025-03-29,9,Green Valley Hospital,General Medicine,Dr. Kulkarni,Urgent,ICICI Lombard,26734.53
+P0595,47,Male,Diabetes,2025-07-13,2025-08-01,19,Hope Hospital,Endocrinology,Dr. Sharma,Urgent,Care Health,23239.93
+P0596,40,Female,Hypertension,2024-07-27,2024-08-15,19,City Hospital,Cardiology,Dr. Patel,Elective,Star Health,18235.03
+P0597,35,Male,Diabetes,2024-06-09,2024-06-14,5,Central Care Hospital,General Medicine,Dr. Deshmukh,Urgent,ICICI Lombard,25550.18
+P0598,58,Male,Hypertension,2025-09-07,2025-09-09,2,City Hospital,Cardiology,Dr. Rao,Elective,Care Health,14519.87
+P0599,63,Female,Heart Disease,2024-05-26,2024-06-05,10,Green Valley Hospital,Cardiology,Dr. Shah,Urgent,HDFC ERGO,50150.85
+P0600,75,Male,Asthma,2025-09-30,2025-10-01,1,Central Care Hospital,Pulmonology,Dr. Sharma,Emergency,HDFC ERGO,36647.28
+P0601,47,Male,Heart Disease,2025-01-07,2025-01-17,10,City Hospital,Cardiothoracic,Dr. Patel,Elective,HDFC ERGO,51713.85
+P0602,90,Male,Heart Disease,2024-09-11,2024-09-30,19,Green Valley Hospital,Cardiothoracic,Dr. Deshmukh,Urgent,Star Health,61184.42
+P0603,6,Female,Arthritis,2025-12-02,2025-12-05,3,Green Valley Hospital,Rheumatology,Dr. Shah,Emergency,HDFC ERGO,21252.64
+P0604,6,Male,Asthma,2025-02-17,2025-03-06,17,Sunrise Medical Center,Pulmonology,Dr. Shah,Emergency,ICICI Lombard,27770.17
+P0605,19,Female,Diabetes,2024-08-15,2024-08-16,1,City Hospital,Endocrinology,Dr. Sharma,Urgent,ICICI Lombard,20400.59
+P0606,3,Female,Arthritis,2025-08-27,2025-09-08,12,Central Care Hospital,Orthopedics,Dr. Joshi,Emergency,HDFC ERGO,27201.9
+P0607,30,Male,Arthritis,2024-06-18,2024-06-26,8,Central Care Hospital,Orthopedics,Dr. Shah,Emergency,Niva Bupa,31107.75
+P0608,53,Male,Asthma,2025-01-16,2025-01-27,11,Hope Hospital,General Medicine,Dr. Deshmukh,Urgent,Care Health,16682.54
+P0609,49,Male,Flu,2024-06-19,2024-06-21,2,Hope Hospital,Pulmonology,Dr. Deshmukh,Urgent,Care Health,9533.38
+P0610,51,Female,Asthma,2025-05-14,2025-05-17,3,Green Valley Hospital,Pulmonology,Dr. Kulkarni,Elective,Star Health,27114.66
+P0611,57,Female,Flu,2025-08-28,2025-09-16,19,Central Care Hospital,General Medicine,Dr. Patel,Urgent,HDFC ERGO,9795.27
+P0612,15,Female,Diabetes,2024-02-10,2024-02-14,4,Green Valley Hospital,Endocrinology,Dr. Kulkarni,Urgent,HDFC ERGO,15032.62
+P0613,43,Female,Arthritis,2025-08-08,2025-08-27,19,Hope Hospital,Orthopedics,Dr. Kulkarni,Urgent,Care Health,25933.64
+P0614,77,Male,Asthma,2025-09-07,2025-09-20,13,Central Care Hospital,General Medicine,Dr. Shah,Elective,ICICI Lombard,27099.61
+P0615,57,Male,Diabetes,2025-03-19,2025-03-30,11,Hope Hospital,Endocrinology,Dr. Sharma,Elective,ICICI Lombard,23977.3
+P0616,42,Male,Diabetes,2025-04-07,2025-04-12,5,Green Valley Hospital,General Medicine,Dr. Deshmukh,Emergency,Star Health,34978.04
+P0617,75,Male,Asthma,2025-05-30,2025-06-01,2,City Hospital,Pulmonology,Dr. Shah,Elective,ICICI Lombard,18926.79
+P0618,56,Male,Asthma,2024-07-09,2024-07-11,2,Sunrise Medical Center,General Medicine,Dr. Patel,Urgent,HDFC ERGO,18274.64
+P0619,63,Female,Hypertension,2024-05-10,2024-05-18,8,Hope Hospital,General Medicine,Dr. Rao,Urgent,Star Health,13480.28
+P0620,17,Male,Flu,2025-09-17,2025-09-27,10,Central Care Hospital,Pulmonology,Dr. Patel,Elective,Niva Bupa,9118.61
+P0621,63,Female,Heart Disease,2024-12-08,2024-12-21,13,Hope Hospital,Cardiothoracic,Dr. Joshi,Urgent,Care Health,49795.35
+P0622,45,Female,Flu,2025-10-11,2025-10-28,17,City Hospital,General Medicine,Dr. Patel,Elective,ICICI Lombard,6151.27
+P0623,35,Male,Arthritis,2024-03-17,2024-03-26,9,Hope Hospital,Rheumatology,Dr. Deshmukh,Urgent,HDFC ERGO,26049.13
+P0624,4,Female,Heart Disease,2024-12-15,2024-12-20,5,Hope Hospital,Cardiothoracic,Dr. Patel,Urgent,Niva Bupa,88610.29
+P0625,21,Female,Hypertension,2024-11-16,2024-11-17,1,Green Valley Hospital,General Medicine,Dr. Mehta,Elective,HDFC ERGO,12690.1
+P0626,21,Female,Asthma,2024-09-20,2024-09-27,7,Central Care Hospital,Pulmonology,Dr. Shah,Elective,ICICI Lombard,26998.46
+P0627,30,Female,Asthma,2024-04-19,2024-04-29,10,Hope Hospital,Pulmonology,Dr. Sharma,Emergency,HDFC ERGO,30527.67
+P0628,57,Male,Arthritis,2025-02-19,2025-02-21,2,Green Valley Hospital,Orthopedics,Dr. Rao,Urgent,Star Health,19019.87
+P0629,19,Male,Arthritis,2024-02-26,2024-03-12,15,City Hospital,Orthopedics,Dr. Shah,Emergency,ICICI Lombard,30123.95
+P0630,87,Male,Asthma,2025-01-25,2025-02-07,13,City Hospital,Pulmonology,Dr. Joshi,Emergency,HDFC ERGO,42896.67
+P0631,39,Male,Asthma,2025-12-04,2025-12-14,10,Sunrise Medical Center,General Medicine,Dr. Joshi,Urgent,HDFC ERGO,33487.84
+P0632,5,Male,Arthritis,2025-12-10,2025-12-14,4,Green Valley Hospital,Orthopedics,Dr. Mehta,Elective,ICICI Lombard,26892.55
+P0633,54,Male,Arthritis,2025-07-11,2025-07-23,12,Central Care Hospital,Orthopedics,Dr. Joshi,Elective,Niva Bupa,17323.69
+P0634,84,Male,Arthritis,2025-01-14,2025-01-19,5,Central Care Hospital,Orthopedics,Dr. Sharma,Elective,Star Health,18803.87
+P0635,11,Female,Arthritis,2025-09-11,2025-09-21,10,Green Valley Hospital,Orthopedics,Dr. Rao,Elective,Niva Bupa,26917.5
+P0636,15,Female,Arthritis,2024-12-03,2024-12-22,19,Sunrise Medical Center,Rheumatology,Dr. Rao,Emergency,HDFC ERGO,27185.87
+P0637,46,Female,Flu,2025-03-12,2025-03-28,16,Green Valley Hospital,General Medicine,Dr. Kulkarni,Elective,Niva Bupa,10779.92
+P0638,14,Male,Hypertension,2025-01-23,2025-02-07,15,Sunrise Medical Center,General Medicine,Dr. Joshi,Urgent,Star Health,17161.48
+P0639,25,Female,Arthritis,2025-10-24,2025-10-25,1,Central Care Hospital,Orthopedics,Dr. Patel,Emergency,ICICI Lombard,34464.24
+P0640,18,Male,Asthma,2024-04-01,2024-04-12,11,Green Valley Hospital,Pulmonology,Dr. Rao,Emergency,Niva Bupa,30960.01
+P0641,7,Female,Diabetes,2024-10-02,2024-10-10,8,Sunrise Medical Center,General Medicine,Dr. Shah,Elective,ICICI Lombard,15780.6
+P0642,48,Female,Diabetes,2025-01-30,2025-02-07,8,Sunrise Medical Center,General Medicine,Dr. Rao,Emergency,Care Health,26078.11
+P0643,69,Male,Arthritis,2024-04-16,2024-04-29,13,Green Valley Hospital,Rheumatology,Dr. Deshmukh,Elective,ICICI Lombard,22655.51
+P0644,56,Female,Asthma,2024-09-06,2024-09-17,11,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,ICICI Lombard,35127.39
+P0645,63,Female,Asthma,2025-02-27,2025-03-12,13,City Hospital,Pulmonology,Dr. Shah,Urgent,Star Health,17594.5
+P0646,4,Male,Hypertension,2025-09-13,2025-09-18,5,City Hospital,General Medicine,Dr. Kulkarni,Emergency,ICICI Lombard,23503.8
+P0647,83,Male,Arthritis,2024-01-12,2024-01-14,2,Sunrise Medical Center,Rheumatology,Dr. Mehta,Elective,Niva Bupa,19163.28
+P0648,56,Female,Arthritis,2025-01-20,2025-01-22,2,City Hospital,Rheumatology,Dr. Patel,Urgent,Care Health,23037.25
+P0649,80,Female,Asthma,2025-04-23,2025-04-27,4,Sunrise Medical Center,General Medicine,Dr. Deshmukh,Emergency,Care Health,22580.64
+P0650,78,Male,Flu,2025-11-22,2025-11-26,4,City Hospital,Pulmonology,Dr. Mehta,Elective,HDFC ERGO,9074.46
+P0651,11,Male,Hypertension,2025-08-16,2025-08-17,1,Central Care Hospital,Cardiology,Dr. Patel,Elective,Care Health,19987.34
+P0652,56,Male,Arthritis,2025-10-12,2025-10-30,18,City Hospital,Orthopedics,Dr. Shah,Urgent,Star Health,27310.29
+P0653,42,Female,Flu,2025-06-03,2025-06-18,15,Hope Hospital,General Medicine,Dr. Deshmukh,Emergency,HDFC ERGO,12960.91
+P0654,18,Male,Hypertension,2025-05-20,2025-05-31,11,Hope Hospital,Cardiology,Dr. Rao,Elective,ICICI Lombard,20919.36
+P0655,40,Female,Diabetes,2025-01-28,2025-02-05,8,Green Valley Hospital,General Medicine,Dr. Mehta,Urgent,HDFC ERGO,22505.49
+P0656,38,Female,Asthma,2025-03-18,2025-03-20,2,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Emergency,Star Health,36468.33
+P0657,9,Male,Heart Disease,2025-03-31,2025-04-16,16,Hope Hospital,Cardiothoracic,Dr. Rao,Elective,ICICI Lombard,39208.83
+P0658,61,Female,Asthma,2024-02-14,2024-02-15,1,Sunrise Medical Center,Pulmonology,Dr. Rao,Emergency,HDFC ERGO,38428.01
+P0659,9,Male,Arthritis,2025-10-14,2025-10-15,1,Sunrise Medical Center,Rheumatology,Dr. Deshmukh,Emergency,Care Health,18035.9
+P0660,1,Male,Flu,2024-08-02,2024-08-06,4,Green Valley Hospital,Pulmonology,Dr. Deshmukh,Emergency,ICICI Lombard,9401.66
+P0661,31,Female,Diabetes,2024-02-20,2024-03-03,12,Hope Hospital,Endocrinology,Dr. Sharma,Emergency,Star Health,29186.13
+P0662,2,Female,Flu,2025-02-06,2025-02-13,7,Central Care Hospital,Pulmonology,Dr. Deshmukh,Urgent,Star Health,10709.67
+P0663,16,Male,Asthma,2025-02-19,2025-03-07,16,Sunrise Medical Center,General Medicine,Dr. Sharma,Elective,Care Health,26827.16
+P0664,44,Female,Arthritis,2025-02-14,2025-03-06,20,Sunrise Medical Center,Rheumatology,Dr. Deshmukh,Emergency,HDFC ERGO,30945.99
+P0665,72,Female,Hypertension,2024-03-09,2024-03-13,4,City Hospital,Cardiology,Dr. Mehta,Emergency,Care Health,25691.56
+P0666,48,Male,Diabetes,2024-03-08,2024-03-09,1,Green Valley Hospital,General Medicine,Dr. Deshmukh,Urgent,Niva Bupa,16662.38
+P0667,22,Male,Asthma,2024-01-01,2024-01-05,4,Hope Hospital,General Medicine,Dr. Deshmukh,Elective,ICICI Lombard,30828.03
+P0668,32,Female,Arthritis,2025-03-17,2025-04-01,15,Hope Hospital,Orthopedics,Dr. Sharma,Urgent,Niva Bupa,20303.64
+P0669,26,Male,Heart Disease,2025-02-11,2025-02-16,5,Sunrise Medical Center,Cardiology,Dr. Mehta,Urgent,HDFC ERGO,60357.8
+P0670,72,Female,Asthma,2025-09-24,2025-10-10,16,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Urgent,ICICI Lombard,21207.66
+P0671,37,Female,Flu,2025-07-31,2025-08-04,4,City Hospital,General Medicine,Dr. Rao,Emergency,Niva Bupa,7437.77
+P0672,10,Male,Diabetes,2025-09-11,2025-09-26,15,Green Valley Hospital,General Medicine,Dr. Deshmukh,Emergency,Star Health,30393.33
+P0673,24,Male,Hypertension,2024-04-22,2024-04-28,6,Hope Hospital,Cardiology,Dr. Kulkarni,Urgent,HDFC ERGO,22644.98
+P0674,50,Male,Flu,2025-07-02,2025-07-07,5,City Hospital,Pulmonology,Dr. Shah,Urgent,Care Health,7071.02
+P0675,63,Male,Flu,2024-08-20,2024-08-30,10,Central Care Hospital,Pulmonology,Dr. Sharma,Emergency,Star Health,7410.14
+P0676,6,Female,Asthma,2024-05-14,2024-05-25,11,Sunrise Medical Center,General Medicine,Dr. Joshi,Elective,Star Health,17887.72
+P0677,46,Female,Arthritis,2024-01-05,2024-01-24,19,Hope Hospital,Orthopedics,Dr. Sharma,Urgent,ICICI Lombard,20266.3
+P0678,19,Female,Flu,2025-07-15,2025-08-03,19,Central Care Hospital,General Medicine,Dr. Rao,Urgent,HDFC ERGO,8631.78
+P0679,47,Female,Asthma,2025-05-07,2025-05-17,10,Hope Hospital,General Medicine,Dr. Sharma,Emergency,Niva Bupa,20377.49
+P0680,76,Male,Hypertension,2024-10-18,2024-11-06,19,Hope Hospital,Cardiology,Dr. Patel,Emergency,Care Health,22396.37
+P0681,73,Male,Diabetes,2025-05-11,2025-05-13,2,Hope Hospital,Endocrinology,Dr. Shah,Emergency,ICICI Lombard,18365.9
+P0682,54,Female,Diabetes,2024-09-23,2024-10-02,9,City Hospital,Endocrinology,Dr. Sharma,Elective,Niva Bupa,22478.7
+P0683,73,Male,Hypertension,2024-09-01,2024-09-13,12,Central Care Hospital,General Medicine,Dr. Mehta,Emergency,ICICI Lombard,26985.66
+P0684,50,Female,Arthritis,2024-12-28,2025-01-02,5,Green Valley Hospital,Orthopedics,Dr. Patel,Emergency,Care Health,28674.64
+P0685,83,Male,Asthma,2024-10-12,2024-10-31,19,Central Care Hospital,Pulmonology,Dr. Joshi,Emergency,Star Health,27423.34
+P0686,68,Female,Flu,2024-09-08,2024-09-16,8,Sunrise Medical Center,Pulmonology,Dr. Patel,Elective,ICICI Lombard,7265.97
+P0687,76,Male,Flu,2025-04-16,2025-04-19,3,Central Care Hospital,General Medicine,Dr. Shah,Emergency,ICICI Lombard,12857.19
+P0688,1,Female,Heart Disease,2025-01-17,2025-01-24,7,Central Care Hospital,Cardiology,Dr. Sharma,Urgent,Star Health,77603.44
+P0689,31,Female,Asthma,2025-12-15,2025-12-18,3,Green Valley Hospital,Pulmonology,Dr. Patel,Elective,Niva Bupa,22320.96
+P0690,76,Female,Diabetes,2024-02-02,2024-02-09,7,Central Care Hospital,Endocrinology,Dr. Kulkarni,Emergency,HDFC ERGO,16952.47
+P0691,6,Male,Hypertension,2025-08-24,2025-09-12,19,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Urgent,Star Health,15311.6
+P0692,1,Male,Asthma,2025-11-15,2025-11-16,1,Central Care Hospital,Pulmonology,Dr. Deshmukh,Elective,Star Health,22936.61
+P0693,18,Male,Diabetes,2024-03-10,2024-03-11,1,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,Star Health,22000.3
+P0694,12,Male,Diabetes,2025-02-05,2025-02-10,5,Green Valley Hospital,General Medicine,Dr. Deshmukh,Emergency,Care Health,16328.74
+P0695,66,Male,Arthritis,2024-08-21,2024-09-04,14,Green Valley Hospital,Orthopedics,Dr. Rao,Elective,Star Health,18904.47
+P0696,77,Male,Hypertension,2025-03-16,2025-03-25,9,Green Valley Hospital,General Medicine,Dr. Joshi,Urgent,ICICI Lombard,17067.15
+P0697,10,Female,Hypertension,2024-05-22,2024-05-31,9,Central Care Hospital,General Medicine,Dr. Rao,Emergency,Care Health,15260.98
+P0698,6,Male,Heart Disease,2024-07-24,2024-07-26,2,Sunrise Medical Center,Cardiology,Dr. Kulkarni,Emergency,ICICI Lombard,96041.02
+P0699,53,Female,Arthritis,2025-05-04,2025-05-22,18,City Hospital,Rheumatology,Dr. Shah,Emergency,ICICI Lombard,27181.63
+P0700,90,Female,Arthritis,2025-10-03,2025-10-07,4,City Hospital,Orthopedics,Dr. Deshmukh,Elective,ICICI Lombard,19525.22
+P0701,76,Female,Flu,2025-08-14,2025-08-31,17,Green Valley Hospital,Pulmonology,Dr. Shah,Elective,Care Health,6308.51
+P0702,46,Female,Diabetes,2025-09-06,2025-09-20,14,City Hospital,General Medicine,Dr. Rao,Elective,HDFC ERGO,22699.96
+P0703,60,Male,Arthritis,2024-05-19,2024-06-08,20,Central Care Hospital,Orthopedics,Dr. Sharma,Emergency,HDFC ERGO,21262.25
+P0704,9,Female,Flu,2025-12-12,2025-12-23,11,Central Care Hospital,Pulmonology,Dr. Deshmukh,Emergency,HDFC ERGO,11997.07
+P0705,88,Female,Flu,2025-08-04,2025-08-11,7,City Hospital,General Medicine,Dr. Patel,Elective,ICICI Lombard,6846.95
+P0706,57,Female,Arthritis,2024-01-15,2024-01-28,13,Central Care Hospital,Orthopedics,Dr. Rao,Emergency,Niva Bupa,21833.54
+P0707,79,Female,Flu,2025-01-02,2025-01-04,2,Central Care Hospital,Pulmonology,Dr. Patel,Emergency,Niva Bupa,12639.78
+P0708,68,Female,Heart Disease,2025-06-12,2025-06-25,13,Green Valley Hospital,Cardiology,Dr. Deshmukh,Emergency,Niva Bupa,49278.73
+P0709,85,Female,Hypertension,2024-09-19,2024-10-02,13,Hope Hospital,Cardiology,Dr. Patel,Emergency,HDFC ERGO,16434.1
+P0710,56,Female,Asthma,2025-12-20,2025-12-24,4,Hope Hospital,General Medicine,Dr. Kulkarni,Urgent,Star Health,33744.68
+P0711,41,Male,Diabetes,2025-05-30,2025-06-06,7,Hope Hospital,General Medicine,Dr. Joshi,Urgent,HDFC ERGO,28063.17
+P0712,56,Male,Arthritis,2025-12-16,2025-12-22,6,Sunrise Medical Center,Rheumatology,Dr. Rao,Emergency,HDFC ERGO,27630.14
+P0713,66,Male,Flu,2025-03-05,2025-03-14,9,City Hospital,General Medicine,Dr. Sharma,Emergency,Care Health,8188.39
+P0714,49,Female,Heart Disease,2025-10-19,2025-11-08,20,Hope Hospital,Cardiothoracic,Dr. Shah,Emergency,ICICI Lombard,59929.0
+P0715,44,Male,Arthritis,2024-01-22,2024-02-04,13,Central Care Hospital,Orthopedics,Dr. Sharma,Emergency,ICICI Lombard,32834.59
+P0716,13,Female,Flu,2025-03-12,2025-03-24,12,Sunrise Medical Center,Pulmonology,Dr. Sharma,Elective,Niva Bupa,7202.74
+P0717,75,Male,Diabetes,2024-02-01,2024-02-15,14,Green Valley Hospital,Endocrinology,Dr. Deshmukh,Urgent,Star Health,21252.62
+P0718,68,Female,Heart Disease,2025-05-16,2025-06-01,16,Central Care Hospital,Cardiothoracic,Dr. Deshmukh,Elective,Niva Bupa,68165.15
+P0719,47,Female,Asthma,2025-04-24,2025-05-13,19,Hope Hospital,Pulmonology,Dr. Kulkarni,Emergency,Niva Bupa,39051.55
+P0720,42,Male,Arthritis,2025-02-15,2025-03-06,19,City Hospital,Rheumatology,Dr. Rao,Emergency,Niva Bupa,28893.65
+P0721,9,Male,Flu,2024-01-19,2024-01-31,12,Hope Hospital,General Medicine,Dr. Rao,Elective,HDFC ERGO,8443.07
+P0722,10,Female,Heart Disease,2025-11-09,2025-11-13,4,Central Care Hospital,Cardiothoracic,Dr. Joshi,Elective,HDFC ERGO,68335.76
+P0723,84,Male,Flu,2025-04-03,2025-04-18,15,Sunrise Medical Center,Pulmonology,Dr. Kulkarni,Emergency,HDFC ERGO,11231.95
+P0724,20,Male,Asthma,2025-07-06,2025-07-25,19,Hope Hospital,General Medicine,Dr. Mehta,Urgent,Niva Bupa,29562.04
+P0725,56,Female,Asthma,2024-12-24,2025-01-02,9,Green Valley Hospital,Pulmonology,Dr. Kulkarni,Elective,ICICI Lombard,16070.84
+P0726,5,Female,Flu,2025-05-21,2025-06-04,14,City Hospital,Pulmonology,Dr. Deshmukh,Urgent,HDFC ERGO,10215.37
+P0727,69,Female,Asthma,2024-05-12,2024-05-22,10,City Hospital,Pulmonology,Dr. Shah,Elective,Star Health,21882.12
+P0728,46,Male,Flu,2024-03-18,2024-03-26,8,Sunrise Medical Center,General Medicine,Dr. Mehta,Emergency,ICICI Lombard,9108.2
+P0729,48,Female,Diabetes,2025-10-21,2025-10-26,5,City Hospital,General Medicine,Dr. Rao,Urgent,Niva Bupa,21807.95
+P0730,19,Male,Asthma,2025-07-12,2025-07-16,4,Central Care Hospital,Pulmonology,Dr. Joshi,Emergency,Star Health,41152.44
+P0731,65,Female,Flu,2024-03-24,2024-03-26,2,Central Care Hospital,General Medicine,Dr. Joshi,Elective,Care Health,9544.64
+P0732,56,Female,Asthma,2024-12-08,2024-12-24,16,Central Care Hospital,Pulmonology,Dr. Sharma,Elective,Star Health,28689.28
+P0733,1,Male,Hypertension,2024-10-03,2024-10-18,15,Green Valley Hospital,General Medicine,Dr. Patel,Elective,Niva Bupa,12922.58
+P0734,15,Male,Diabetes,2024-08-18,2024-08-23,5,City Hospital,General Medicine,Dr. Kulkarni,Emergency,HDFC ERGO,20691.75
+P0735,90,Male,Flu,2025-02-12,2025-02-23,11,Sunrise Medical Center,General Medicine,Dr. Joshi,Emergency,HDFC ERGO,7770.86
+P0736,83,Male,Arthritis,2024-01-01,2024-01-17,16,City Hospital,Orthopedics,Dr. Patel,Urgent,Care Health,18968.39
+P0737,3,Male,Arthritis,2025-09-28,2025-10-09,11,City Hospital,Rheumatology,Dr. Sharma,Urgent,ICICI Lombard,18237.43
+P0738,4,Female,Diabetes,2024-03-11,2024-03-23,12,Central Care Hospital,General Medicine,Dr. Sharma,Urgent,ICICI Lombard,15081.36
+P0739,64,Male,Hypertension,2024-05-15,2024-05-17,2,Sunrise Medical Center,Cardiology,Dr. Rao,Emergency,HDFC ERGO,22893.52
+P0740,16,Male,Asthma,2025-05-22,2025-06-11,20,City Hospital,Pulmonology,Dr. Kulkarni,Elective,ICICI Lombard,25625.59
+P0741,26,Female,Flu,2025-03-14,2025-03-16,2,Sunrise Medical Center,General Medicine,Dr. Shah,Elective,ICICI Lombard,11416.63
+P0742,1,Female,Hypertension,2024-01-14,2024-01-16,2,Hope Hospital,Cardiology,Dr. Patel,Elective,Niva Bupa,18122.72
+P0743,86,Female,Heart Disease,2024-09-18,2024-10-06,18,Green Valley Hospital,Cardiothoracic,Dr. Shah,Emergency,HDFC ERGO,49832.92
+P0744,80,Male,Flu,2025-06-16,2025-06-24,8,Central Care Hospital,General Medicine,Dr. Patel,Emergency,ICICI Lombard,9471.97
+P0745,70,Male,Heart Disease,2024-01-05,2024-01-07,2,Green Valley Hospital,Cardiothoracic,Dr. Patel,Emergency,ICICI Lombard,72669.09
+P0746,65,Female,Diabetes,2024-08-18,2024-08-25,7,Hope Hospital,General Medicine,Dr. Deshmukh,Elective,Care Health,21522.4
+P0747,74,Female,Flu,2024-05-23,2024-06-02,10,Green Valley Hospital,General Medicine,Dr. Mehta,Elective,ICICI Lombard,7077.79
+P0748,18,Female,Diabetes,2024-01-10,2024-01-22,12,Central Care Hospital,General Medicine,Dr. Kulkarni,Urgent,ICICI Lombard,15506.25
+P0749,46,Male,Hypertension,2025-05-22,2025-05-31,9,Green Valley Hospital,Cardiology,Dr. Kulkarni,Urgent,ICICI Lombard,19188.35
+P0750,49,Male,Flu,2025-05-01,2025-05-20,19,Central Care Hospital,General Medicine,Dr. Joshi,Emergency,Star Health,14910.48
+P0751,47,Male,Flu,2025-06-20,2025-06-28,8,City Hospital,General Medicine,Dr. Patel,Emergency,Niva Bupa,15636.16
+P0752,64,Male,Flu,2024-02-05,2024-02-16,11,Sunrise Medical Center,General Medicine,Dr. Rao,Emergency,Niva Bupa,9543.58
+P0753,59,Male,Asthma,2025-08-27,2025-09-01,5,City Hospital,General Medicine,Dr. Joshi,Urgent,ICICI Lombard,17356.43
+P0754,2,Female,Arthritis,2025-11-03,2025-11-23,20,City Hospital,Orthopedics,Dr. Joshi,Urgent,ICICI Lombard,32137.98
+P0755,61,Female,Hypertension,2024-06-27,2024-07-12,15,Central Care Hospital,General Medicine,Dr. Sharma,Urgent,Niva Bupa,22263.86
+P0756,77,Female,Arthritis,2025-06-25,2025-07-06,11,City Hospital,Rheumatology,Dr. Rao,Emergency,HDFC ERGO,25682.67
+P0757,19,Male,Asthma,2024-05-03,2024-05-05,2,City Hospital,Pulmonology,Dr. Sharma,Emergency,Niva Bupa,38294.89
+P0758,78,Female,Heart Disease,2024-11-11,2024-11-27,16,Hope Hospital,Cardiology,Dr. Patel,Elective,HDFC ERGO,51321.88
+P0759,23,Female,Asthma,2024-04-12,2024-04-27,15,City Hospital,General Medicine,Dr. Joshi,Urgent,Niva Bupa,32822.45
+P0760,7,Male,Diabetes,2024-03-08,2024-03-23,15,Sunrise Medical Center,Endocrinology,Dr. Mehta,Emergency,Niva Bupa,20379.46
+P0761,35,Female,Heart Disease,2025-07-27,2025-08-03,7,Hope Hospital,Cardiothoracic,Dr. Kulkarni,Emergency,Star Health,66021.8
+P0762,81,Male,Arthritis,2025-07-23,2025-08-11,19,Green Valley Hospital,Orthopedics,Dr. Patel,Urgent,Care Health,25477.03
+P0763,58,Female,Asthma,2024-12-16,2024-12-25,9,Hope Hospital,Pulmonology,Dr. Rao,Elective,Star Health,30366.98
+P0764,40,Male,Heart Disease,2025-03-11,2025-03-20,9,Central Care Hospital,Cardiology,Dr. Patel,Emergency,HDFC ERGO,74378.42
+P0765,58,Female,Diabetes,2025-11-27,2025-11-28,1,Central Care Hospital,General Medicine,Dr. Sharma,Emergency,Care Health,29094.47
+P0766,36,Male,Heart Disease,2024-12-22,2025-01-03,12,Central Care Hospital,Cardiology,Dr. Kulkarni,Elective,Star Health,38111.6
+P0767,90,Male,Flu,2024-05-08,2024-05-12,4,City Hospital,General Medicine,Dr. Sharma,Urgent,HDFC ERGO,7309.51
+P0768,60,Female,Heart Disease,2024-06-24,2024-07-04,10,Green Valley Hospital,Cardiothoracic,Dr. Deshmukh,Urgent,Niva Bupa,41687.48
+P0769,37,Female,Asthma,2024-01-21,2024-01-28,7,City Hospital,Pulmonology,Dr. Deshmukh,Emergency,Care Health,39984.72
+P0770,90,Female,Asthma,2025-07-28,2025-08-14,17,Sunrise Medical Center,General Medicine,Dr. Joshi,Emergency,HDFC ERGO,24030.77
+P0771,73,Female,Heart Disease,2024-02-07,2024-02-11,4,City Hospital,Cardiothoracic,Dr. Sharma,Urgent,Star Health,75142.6
+P0772,15,Male,Flu,2024-03-27,2024-04-07,11,Sunrise Medical Center,General Medicine,Dr. Deshmukh,Elective,HDFC ERGO,9887.36
+P0773,23,Male,Asthma,2024-06-10,2024-06-29,19,Hope Hospital,Pulmonology,Dr. Patel,Emergency,Care Health,25356.58
+P0774,31,Male,Asthma,2025-04-27,2025-05-10,13,City Hospital,Pulmonology,Dr. Joshi,Elective,ICICI Lombard,31747.31
+P0775,20,Male,Asthma,2025-06-01,2025-06-10,9,Hope Hospital,General Medicine,Dr. Deshmukh,Emergency,HDFC ERGO,27103.87
+P0776,23,Female,Hypertension,2024-11-04,2024-11-07,3,Green Valley Hospital,Cardiology,Dr. Sharma,Urgent,Care Health,20165.53
+P0777,52,Male,Flu,2025-09-03,2025-09-05,2,Green Valley Hospital,Pulmonology,Dr. Joshi,Elective,Niva Bupa,5947.74
+P0778,19,Female,Heart Disease,2024-11-18,2024-11-25,7,Sunrise Medical Center,Cardiology,Dr. Patel,Elective,Star Health,78800.04
+P0779,2,Female,Heart Disease,2025-12-16,2025-12-25,9,Hope Hospital,Cardiothoracic,Dr. Patel,Emergency,ICICI Lombard,49430.0
+P0780,77,Female,Asthma,2024-10-13,2024-10-15,2,City Hospital,General Medicine,Dr. Mehta,Emergency,Care Health,21035.58
+P0781,5,Female,Flu,2024-02-16,2024-03-03,16,Green Valley Hospital,General Medicine,Dr. Deshmukh,Elective,Niva Bupa,6764.35
+P0782,32,Male,Asthma,2024-12-14,2024-12-25,11,Hope Hospital,Pulmonology,Dr. Mehta,Urgent,Care Health,28681.62
+P0783,49,Female,Heart Disease,2025-02-26,2025-03-02,4,Central Care Hospital,Cardiology,Dr. Patel,Elective,Star Health,66025.6
+P0784,24,Male,Flu,2024-01-30,2024-02-05,6,Sunrise Medical Center,General Medicine,Dr. Kulkarni,Emergency,ICICI Lombard,10287.37
+P0785,53,Male,Asthma,2025-05-05,2025-05-10,5,Hope Hospital,General Medicine,Dr. Mehta,Emergency,Star Health,41042.42
+P0786,44,Male,Heart Disease,2025-12-12,2025-12-30,18,Central Care Hospital,Cardiothoracic,Dr. Patel,Urgent,Niva Bupa,53311.69
+P0787,11,Female,Diabetes,2024-07-08,2024-07-09,1,Central Care Hospital,Endocrinology,Dr. Sharma,Urgent,HDFC ERGO,29162.84
+P0788,15,Male,Hypertension,2025-02-24,2025-03-13,17,City Hospital,General Medicine,Dr. Deshmukh,Urgent,Care Health,20302.02
+P0789,17,Male,Asthma,2024-11-02,2024-11-13,11,City Hospital,Pulmonology,Dr. Kulkarni,Elective,Care Health,19269.56
+P0790,15,Female,Hypertension,2024-09-10,2024-09-24,14,City Hospital,Cardiology,Dr. Rao,Elective,Star Health,13427.2
+P0791,51,Male,Arthritis,2024-11-29,2024-12-19,20,Green Valley Hospital,Orthopedics,Dr. Patel,Emergency,HDFC ERGO,20945.03
+P0792,3,Female,Diabetes,2024-10-26,2024-10-28,2,Central Care Hospital,Endocrinology,Dr. Kulkarni,Elective,ICICI Lombard,15342.64
+P0793,78,Female,Heart Disease,2025-11-09,2025-11-17,8,Sunrise Medical Center,Cardiology,Dr. Joshi,Urgent,HDFC ERGO,78819.84
+P0794,12,Female,Arthritis,2025-06-17,2025-06-30,13,Hope Hospital,Rheumatology,Dr. Deshmukh,Elective,Niva Bupa,19820.79
+P0795,19,Male,Asthma,2024-02-22,2024-03-01,8,Sunrise Medical Center,General Medicine,Dr. Patel,Elective,Niva Bupa,21663.75
+P0796,24,Male,Heart Disease,2025-02-20,2025-03-02,10,Sunrise Medical Center,Cardiothoracic,Dr. Deshmukh,Urgent,HDFC ERGO,54222.34
+P0797,63,Female,Asthma,2024-01-13,2024-01-25,12,Sunrise Medical Center,Pulmonology,Dr. Deshmukh,Elective,ICICI Lombard,17994.38
+P0798,48,Female,Diabetes,2024-07-22,2024-08-01,10,Green Valley Hospital,General Medicine,Dr. Deshmukh,Emergency,Care Health,34076.53
+P0799,74,Female,Flu,2024-04-12,2024-04-26,14,Green Valley Hospital,General Medicine,Dr. Kulkarni,Emergency,ICICI Lombard,13428.05
+P0800,77,Female,Diabetes,2024-12-08,2024-12-13,5,City Hospital,Endocrinology,Dr. Rao,Emergency,HDFC ERGO,19510.07
